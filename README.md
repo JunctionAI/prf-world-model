@@ -4,6 +4,9 @@
 
 An open map of where mass sits in society, where it points, and who connects it.
 
+- Live 3D map: https://prf-world-model.vercel.app (New Zealand slice: https://prf-world-model.vercel.app/nz.html)
+- Repository: https://github.com/JunctionAI/prf-world-model
+
 ## The idea
 
 PRF stands for Probability Reality Field. The reference is [probabilityfields.org](https://probabilityfields.org).
@@ -37,7 +40,7 @@ The merged world holds 2,433 people, 1,054 companies, 140 capital pools, 28 gove
 Other parts:
 
 - `viz/NZ-SOCIETY-MAP-3D.html`: the 3D map of the NZ slice.
-- `viz/WORLD-MAP-3D.html`: the 3D map of the merged world. Filter by country, type, direction and mass. Search for a node. Find the shortest sourced path between any two nodes. Predictions are a separate layer you can switch on.
+- `viz/WORLD-MAP-3D.html`: the 3D map of the merged world. Filter by country, type, direction and mass. Search for a node. Find the shortest sourced path between any two nodes. Predictions are a separate layer you can switch on. The same map is hosted at https://prf-world-model.vercel.app
 - `global/GLOBAL-PLAN.md`: the plan for taking the model to global scale, with a small proof in `global/proof/`.
 - `docs/WORLD-MODEL-SCHEMA.md`: the schema every folder follows.
 - `docs/NZ-SOCIETY-MAP.md` and `docs/NZ-ROADMAP.md`: the write-up of the NZ slice and what comes next for it.
