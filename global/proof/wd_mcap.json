@@ -1,0 +1,2761 @@
+{
+  "head" : {
+    "vars" : [ "co", "coLabel", "mcap", "date", "country", "countryLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13677"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "28528761000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "New York Stock Exchange"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-06-30T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q679322"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "24580000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q851"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Saudi Aramco"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Saudi Arabia"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "5177000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "4752000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-02-25T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "4385000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-05T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "3932000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "3890000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "3634000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-29T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "3436000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-10-30T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "3205000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "3162000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "3031000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-21T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "2962404000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-03-24T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "2883000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "2723000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "2470000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-08-24T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "2270000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-08-26T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "2240000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-06-23T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "2200000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2024-11-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "2190000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-04-09T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "2140000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-07-31T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q713418"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "2068000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q865"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "TSMC"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taiwan"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "2030000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "2018000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1961000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1900000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-08-26T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q193701"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1889000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "SpaceX"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q555925"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1874000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Broadcom"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-07-15T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1780000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q193701"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1736000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "SpaceX"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-21T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1724000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-02-18T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q193701"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1679000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "SpaceX"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-05T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1670000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-08-26T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q790060"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1656000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Broadcom"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q790060"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1656000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q334"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Broadcom"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Singapore"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q739084"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1587600000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "U.S. Bancorp"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-07-17T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1542000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1540000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1530000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-05-12T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q790060"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1453000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Broadcom"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-21T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q790060"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1453000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q334"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Broadcom"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Singapore"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-21T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1445000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1359000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-05T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1240000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-11-05T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q116758847"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1188000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Anthropic"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-21T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1080000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-04-06T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1044000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-09-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1040000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-10-27T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1000000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-08-02T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "1000000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2018-09-04T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q555925"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "927836000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Broadcom"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "903544000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q713418"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "895821000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q865"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "TSMC"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taiwan"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "885700000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-02-18T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q128896"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "875905000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "AMD"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "857656000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-29T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "816830000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-01-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q328840"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "794383000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Visa Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q483551"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "779367000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "type" : "literal",
+        "value" : "Q483551"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "751910000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-09-19T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "740960000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-07-15T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q632240"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "713093000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Eli Lilly and Company"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131723"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "712696504252"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q792"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bitcoin"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "El Salvador"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131723"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "712696504252"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q929"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bitcoin"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Central African Republic"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "710080000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-04-18T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q128896"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "702393000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "AMD"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-21T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q156238"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "695875000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ExxonMobil"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "686132000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "666750000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-08-20T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q128896"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "663251000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "AMD"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-05T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q328840"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "657727000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Visa Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-05-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1359568"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "657500000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alibaba Group"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "People's Republic of China"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-02-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "656350000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "644030000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-04-08T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "641100000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-03-20T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "635180000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-04-04T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q713418"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "610911000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q865"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "TSMC"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taiwan"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-11-07T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "602290000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-05-31T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "600000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2017-01-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "591050000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-02-18T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q489921"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "576013000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mastercard"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "568110000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Israel"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-05-16T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q116452644"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "565657747980"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Netflix, Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-06-30T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "548070000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-08-24T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "500000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-01-01T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q328840"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "494680000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Visa Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-08-26T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q328840"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "478760000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Visa Inc."
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2022-01-30T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q156238"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "474414000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ExxonMobil"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2025-08-22T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q489921"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "446250000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mastercard"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-03-24T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q333718"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "430880000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Johnson & Johnson"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-06-23T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q333718"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "430880000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q145"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Johnson & Johnson"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United Kingdom"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2021-06-23T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q319642"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "429061000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chevron Corporation"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-14T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q483551"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "424400000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "type" : "literal",
+        "value" : "Q483551"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-12-31T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3295867"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "417241000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Coca-Cola Company"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-11-21T00:00:00Z"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "mcap" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "407000000000"
+      },
+      "country" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "countryLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      },
+      "date" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2016-01-01T00:00:00Z"
+      }
+    } ]
+  }
+}

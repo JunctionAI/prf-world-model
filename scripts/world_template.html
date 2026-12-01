@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRF World Map · Public institutions and their ties</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0f17;--panel:#101721;--line:#2b3545;--ink:#edf3fa;--muted:#a6b4c5;--accent:#8de0e8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,Arial,sans-serif}
+main{display:grid;grid-template-columns:320px minmax(0,1fr);height:100dvh}aside{padding:22px;background:var(--panel);border-right:1px solid var(--line);overflow:auto}h1,h2,p{margin:0}h1{font-size:28px;letter-spacing:-1.2px}h2,summary{font-size:15px;font-weight:650}
+p{color:var(--muted);margin:.45em 0}section,details,footer{border-top:1px solid var(--line);padding:14px 0 0;margin-top:14px}summary{cursor:pointer}label{display:block;margin:8px 0 4px}input,select,button{font:inherit;color:inherit;background:#162030;border:1px solid #3a495d;border-radius:5px;padding:7px}
+input:not([type=checkbox]),select{width:100%;accent-color:var(--accent)}input[type=checkbox]{accent-color:var(--accent)}button{cursor:pointer}button:hover{border-color:#9ab1c7}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.toggles{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}.toggles button{font-size:12px;padding:4px 7px;border-radius:12px}.toggles button[aria-pressed=false]{opacity:.55;text-decoration:line-through}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+#stage{position:relative;overflow:hidden;min-height:0}#g,#flat{position:absolute;inset:0}#flat{width:100%;height:100%}.hud,#card{position:absolute;z-index:2;background:#101722eb;border:1px solid var(--line);border-radius:8px}.hud{left:16px;top:16px;padding:8px 12px;pointer-events:none}.hud strong{display:block}.hud span,footer,small{font-size:12px;color:var(--muted)}
+#card{right:16px;bottom:16px;padding:14px;width:min(380px,calc(100% - 32px));max-height:48%;overflow:auto}#card h2{font-size:19px}#card ul,#hops{padding-left:20px}li{margin:7px 0}a,.textbtn{color:#9ed7ff}.textbtn{border:0;background:none;text-align:left;padding:0}.dismiss{float:right}.actions{display:flex;gap:6px;margin-top:8px}#find{background:var(--accent);color:#101721;font-weight:650}footer a{color:inherit}#tip{position:absolute;bottom:14px;left:16px;pointer-events:none;font:12px Inter,Arial,sans-serif;color:var(--muted)}[hidden]{display:none!important}
+@media(max-width:720px){main{grid-template-columns:1fr;grid-template-rows:minmax(280px,52dvh) 1fr}aside{grid-row:2;border:0;border-top:1px solid var(--line);padding:16px}#stage{grid-row:1}.hud{top:8px;left:8px}#card{right:8px;bottom:8px;max-height:65%}#tip{display:none}}
+</style>
+<script defer src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+<script defer src="https://unpkg.com/three-spritetext@1.8.2/dist/three-spritetext.min.js"></script>
+<script defer src="https://unpkg.com/3d-force-graph@1.73.3/dist/3d-force-graph.min.js"></script>
+</head><body><main>
+<aside><h1>PRF World Map</h1>
+<p>Size shows mass. Colour shows sector. Wireframes mark unmeasured mass. Explore public roles and ownership, with sources on entity and relationship cards.</p>
+<section><label for="search">Focus an entity</label><input type="search" id="search" list="names" placeholder="Search by name" autocomplete="off"><small id="searchStatus" role="status"></small>
+<label for="country">Country</label><select id="country"></select>
+<label for="mass">Minimum mass score <output id="threshold">0</output></label><input id="mass" type="range" min="0" value="0" step=".5">
+<label><input type="checkbox" id="people"> Show people</label>
+<label><input type="checkbox" id="pred"> Show predictions · dashed pink</label>
+<details><summary>Direction / sector</summary><div class="toggles" id="dirs"></div></details>
+<details><summary>Entity type</summary><div class="toggles" id="types"></div></details></section>
+<section><h2>Who to reach</h2><p>Junction’s private ties are outside this open map. Start from a public entry point. Paths follow sourced relationships in either direction across the full map.</p>
+<form id="route"><label for="from">From</label><input id="from" list="names" required>
+<label for="to">To</label><input id="to" list="names" required>
+<div class="actions"><button id="find" type="submit">Find path</button><button type="button" id="clear" hidden>Clear path</button></div></form>
+<p id="pathStatus" role="status"></p><ol id="hops"></ol></section>
+<footer>Wikidata CC0 · NZ Treasury CC BY 4.0. Other sources retain their own terms. <a href="../DATA-SOURCES.md">Data sources</a><br>Built <time id="built"></time></footer>
+</aside><div id="stage"><div id="g"></div><canvas id="flat" aria-label="Interactive country clusters"></canvas>
+<div class="hud"><strong id="level"></strong><span id="counts" aria-live="polite"></span></div>
+<div id="tip"></div><article id="card" hidden></article></div></main><datalist id="names"></datalist>
+<script>
+'use strict';
+const DATA=__DATA__;
+const $=id=>document.getElementById(id);
+const DC={ai_tech:'#22c3e6',capital:'#ffc83d',energy_infra:'#3ddc84',primary:'#a3e635',government:'#ff8a3d',health:'#ff4fd8',property:'#b58cff',consumer:'#4f8cff',transport:'#f2e27a',industrial:'#9aa6bd',network:'#ffffff'};
+const nodes=new Map(DATA.nodes.map(n=>[n.id,n])), adjacent=new Map(DATA.nodes.map(n=>[n.id,[]]));
+DATA.links.forEach(e=>{adjacent.get(e.a).push(e);adjacent.get(e.b).push(e)});
+const countries=new Map(), nameIndex=new Map();
+function norm(s){return s.trim().normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase()}
+for(const n of DATA.nodes){
+  countries.set(n.c,(countries.get(n.c)||0)+1);
+  const key=norm(n.name);
+  if(!nameIndex.has(key))nameIndex.set(key,[]);
+  nameIndex.get(key).push(n);
+}
+const countryNames=new Intl.DisplayNames(['en'],{type:'region'});
+const region=c=>c==='XX'?'Unknown / international':countryNames.of(c);
+const countryCodes=[...countries.keys()].sort((a,b)=>region(a).localeCompare(region(b)));
+const display=n=>nameIndex.get(norm(n.name)).length===1?n.name:n.name+' ['+n.id+']';
+const byDisplay=new Map(DATA.nodes.map(n=>[norm(display(n)),n]));
+function resolve(s){
+  const key=norm(s);
+  return nodes.get(s)||byDisplay.get(key)||(nameIndex.get(key)?.length===1?nameIndex.get(key)[0]:null);
+}
+function el(tag,text){const x=document.createElement(tag);if(text!==undefined)x.textContent=text;return x}
+function button(text,fn){const b=el('button',text);b.type='button';b.onclick=fn;return b}
+function source(url,title){
+  if(!/^https?:\/\//i.test(url||''))return document.createTextNode('');
+  const a=el('a',title);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;
+}
+const opts=document.createDocumentFragment();
+[...byDisplay.values()].sort((a,b)=>a.name.localeCompare(b.name)).forEach(n=>opts.append(new Option(display(n),display(n))));
+$('names').append(opts);
+$('country').add(new Option('All ('+nodes.size+')',''));
+countryCodes.forEach(c=>$('country').add(new Option(region(c)+' · '+c+' ('+countries.get(c)+')',c)));
+const entry=DATA.nodes.find(n=>n.c==='NZ'&&n.t==='state')||nodes.get('nz-org-institute-of-directors')||DATA.nodes.find(n=>n.c==='NZ'&&n.t!=='person');
+if(entry)$('from').value=display(entry);
+$('built').textContent=DATA.built;
+$('mass').max=Math.ceil(Math.max(...DATA.nodes.map(n=>Number(n.m))));
+const sectors=new Set(DATA.nodes.map(n=>n.d)), types=new Set(DATA.nodes.map(n=>n.t));
+function toggles(container,set,names,colors){
+  [...set].sort().forEach(key=>{
+    const b=button(names[key]||key.replaceAll('_',' '),()=>{
+      if(set.has(key))set.delete(key);else set.add(key);
+      b.setAttribute('aria-pressed',set.has(key));leaveDetail();refresh();
+    });
+    b.setAttribute('aria-pressed','true');
+    if(colors){const dot=el('span');dot.className='dot';dot.style.background=colors[key]||'#aaa';b.prepend(dot)}
+    $(container).append(b);
+  });
+}
+toggles('dirs',sectors,DATA.directions,DC);toggles('types',types,{},null);
+let selected=null,pathNodes=new Set(),pathEdges=new Set(),shown=[],visibleEdges=[],graph=null,flatPoints=[],flatPredictions=[];
+const cluster=new Map(countryCodes.map((c,i)=>{
+  const t=i*2.399963, radius=70*Math.sqrt(i);
+  return [c,{x:radius*Math.cos(t),y:radius*Math.sin(t),z:95*Math.sin(t*.7)}];
+}));
+const countryOrdinal=new Map();
+for(const n of DATA.nodes){
+  const pole=cluster.get(n.c),i=countryOrdinal.get(n.c)||0;
+  countryOrdinal.set(n.c,i+1);
+  const t=i*2.399963,r=Math.sqrt(i+1)*4;
+  n.x=pole.x+r*Math.cos(t);n.y=pole.y+r*Math.sin(t);n.z=pole.z+24*Math.sin(t);
+}
+const incidentPerson=new Set();
+for(const e of DATA.links){
+  if(nodes.get(e.a).anchor)incidentPerson.add(e.b);
+  if(nodes.get(e.b).anchor)incidentPerson.add(e.a);
+}
+function clearPath(){
+  pathNodes.clear();pathEdges.clear();$('hops').replaceChildren();$('pathStatus').textContent='';$('clear').hidden=true;
+}
+function leaveDetail(){selected=null;$('card').hidden=true;$('searchStatus').textContent='';clearPath()}
+function refresh(){
+  const country=$('country').value,people=$('people').checked,min=+$('mass').value;
+  const focusIds=new Set(pathNodes);
+  if(selected){
+    focusIds.add(selected.id);
+    for(const e of adjacent.get(selected.id)){focusIds.add(e.a);focusIds.add(e.b)}
+  }
+  const passes=n=>types.has(n.t)&&sectors.has(n.d)&&Number(n.m)>=min;
+  const predictionSet=$('pred').checked?DATA.predictions.filter(e=>[nodes.get(e.a),nodes.get(e.b)].every(n=>(!country||n.c===country)&&passes(n))):[];
+  const predictionIds=new Set(predictionSet.flatMap(e=>[e.a,e.b]));
+  shown=DATA.nodes.filter(n=>{
+    if(focusIds.size)return focusIds.has(n.id);
+    if(predictionIds.has(n.id))return true;
+    if(!passes(n)||(!people&&n.t==='person'))return false;
+    return country?n.c===country:n.anchor||(people&&n.t==='person'&&incidentPerson.has(n.id));
+  });
+  const ids=new Set(shown.map(n=>n.id));
+  visibleEdges=DATA.links.concat(predictionSet).filter(e=>ids.has(e.a)&&ids.has(e.b));
+  $('threshold').textContent=min;
+  $('level').textContent=selected?'Node · '+selected.name:pathNodes.size?'Public path':country?'Country · '+region(country):'World · anchors';
+  $('counts').textContent=shown.length.toLocaleString()+' entities · '+visibleEdges.length.toLocaleString()+' links';
+  if(graph){
+    graph.graphData({nodes:shown,links:visibleEdges.map(e=>({source:e.a,target:e.b,e}))});
+  }else drawFlat();
+}
+function fit(){
+  if(graph&&shown.length)requestAnimationFrame(()=>graph.zoomToFit(480,48));
+}
+function focus(n){
+  clearPath();selected=n;refresh();
+  const card=$('card');card.replaceChildren();card.hidden=false;
+  const close=button('Close',()=>{leaveDetail();refresh();fit()});close.className='dismiss';card.append(close);
+  card.append(el('h2',n.name),el('p',[region(n.c),n.t.replaceAll('_',' '),DATA.directions[n.d]||n.d].join(' · ')));
+  const number=n.mv!==''?Number(n.mv).toLocaleString('en',{maximumFractionDigits:4}):'';
+  card.append(el('div',[n.ms,number,n.mu,n.md].filter(Boolean).join(' · ')));
+  if(n.notes)card.append(el('p',n.notes));
+  card.append(source(n.src,'Entity source'));
+  if(n.msrc!==n.src&&/^https?:/.test(n.msrc)){card.append(' · ',source(n.msrc,'Mass source'))}
+  const list=el('ul');
+  for(const e of adjacent.get(n.id)){
+    const other=nodes.get(e.a===n.id?e.b:e.a);
+    const jump=button(other.name,()=>focus(other));jump.className='textbtn';
+    const item=el('li');item.append(n.id===e.a?'→ ':'← ',jump,' · '+(e.r||e.k.replaceAll('_',' '))+' · ',source(e.src,'Source'));
+    if(e.k==='same_as')item.append(' · low confidence');
+    list.append(item);
+  }
+  card.append(el('h3','Public ties ('+adjacent.get(n.id).length+')'),list);
+  if(graph){
+    const cam=graph.camera().position,dx=cam.x-n.x,dy=cam.y-n.y,dz=cam.z-n.z;
+    const scale=135/(Math.hypot(dx,dy,dz)||1);
+    graph.cameraPosition({x:n.x+dx*scale,y:n.y+dy*scale,z:n.z+dz*scale},n,500);
+  }
+}
+function search(){
+  const n=resolve($('search').value);
+  if(n){focus(n);$('searchStatus').textContent=''}
+  else $('searchStatus').textContent='Choose a matching entity from the suggestions.';
+}
+$('search').onchange=search;
+$('search').onkeydown=e=>{if(e.key==='Enter')search()};
+$('country').onchange=()=>{leaveDetail();$('people').checked=!!$('country').value;refresh();fit()};
+for(const id of ['people','pred','mass'])$(id).oninput=()=>{leaveDetail();refresh()};
+$('clear').onclick=()=>{leaveDetail();refresh();fit()};
+function shortest(a,b){
+  const previous=new Map([[a,null]]),queue=[a];
+  for(let i=0;i<queue.length&&!previous.has(b);i++){
+    const current=queue[i];
+    for(const edge of adjacent.get(current)){
+      const next=edge.a===current?edge.b:edge.a;
+      if(previous.has(next))continue;
+      previous.set(next,{current,edge,next});queue.push(next);
+    }
+  }
+  if(!previous.has(b))return null;
+  const hops=[];
+  for(let x=b;x!==a;){const step=previous.get(x);hops.push(step);x=step.current}
+  return hops.reverse();
+}
+$('route').onsubmit=event=>{
+  event.preventDefault();leaveDetail();
+  const a=resolve($('from').value),b=resolve($('to').value);
+  const hops=a&&b?shortest(a.id,b.id):null;
+  if(!a||!b)$('pathStatus').textContent='Choose a matching entity for each endpoint.';
+  else if(!hops)$('pathStatus').textContent='No path in the sourced graph.';
+  else {
+    pathNodes.add(a.id);$('clear').hidden=false;
+    $('pathStatus').textContent=hops.length+' public '+(hops.length===1?'hop':'hops')+' from '+a.name+' to '+b.name+'.';
+    for(const {current,edge,next} of hops){
+      pathNodes.add(next);pathEdges.add(edge);
+      const arrow=current===edge.a?' → ':' ← ';
+      const text=nodes.get(current).name+arrow+(edge.r||edge.k.replaceAll('_',' '))+arrow+nodes.get(next).name;
+      const li=el('li',text+' · ');li.append(source(edge.src,'Source'));
+      if(edge.k==='same_as')li.append(' · low-confidence name match');
+      $('hops').append(li);
+    }
+  }
+  refresh();fit();
+};
+const radius=n=>2.7+Math.sqrt(Math.max(0,Number(n.m)))*2;
+function drawFlat(){
+  const cv=$('flat'),w=$('stage').clientWidth,h=$('stage').clientHeight,dpr=Math.min(devicePixelRatio||1,2);
+  cv.width=w*dpr;cv.height=h*dpr;
+  const ctx=cv.getContext('2d');ctx.scale(dpr,dpr);
+  flatPoints=[];flatPredictions=[];if(!shown.length)return;
+  const xs=shown.map(n=>n.x),ys=shown.map(n=>n.y),xmin=Math.min(...xs),xmax=Math.max(...xs),ymin=Math.min(...ys),ymax=Math.max(...ys);
+  const scale=Math.min((w-60)/Math.max(80,xmax-xmin),(h-100)/Math.max(80,ymax-ymin));
+  const coords=new Map();
+  shown.forEach(n=>{
+    const point={n,x:w/2+(n.x-(xmin+xmax)/2)*scale,y:h/2+(n.y-(ymin+ymax)/2)*scale,r:Math.min(9,radius(n))};
+    coords.set(n.id,point);flatPoints.push(point);
+  });
+  for(const e of visibleEdges){
+    const a=coords.get(e.a),b=coords.get(e.b);
+    if(e.k==='prediction')flatPredictions.push({a,b,e});
+    ctx.strokeStyle=e.k==='prediction'?'#ff7ad9':pathEdges.has(e)?'#ecfaff':'#39445a';
+    ctx.setLineDash(e.k==='prediction'?[4,4]:[]);ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+  }
+  ctx.setLineDash([]);
+  for(const {n,x,y,r} of flatPoints){
+    ctx.fillStyle=ctx.strokeStyle=DC[n.d]||'#aaa';ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);
+    if(n.ms==='UNMEASURED'||n.t==='gap')ctx.stroke();else ctx.fill();
+    if(pathNodes.has(n.id)||selected===n){ctx.strokeStyle='white';ctx.beginPath();ctx.arc(x,y,r+2,0,2*Math.PI);ctx.stroke()}
+  }
+}
+function hit(e){
+  const rect=$('flat').getBoundingClientRect();
+  return flatPoints.findLast(p=>Math.hypot(p.x-e.clientX+rect.left,p.y-e.clientY+rect.top)<=p.r+2)?.n;
+}
+$('flat').onclick=e=>{const n=hit(e);if(n)focus(n)};
+$('flat').onmousemove=e=>{
+  const n=hit(e);
+  if(n){$('flat').title=n.name;return}
+  const rect=$('flat').getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top;
+  const line=flatPredictions.find(({a,b})=>{
+    const dx=b.x-a.x,dy=b.y-a.y,t=((x-a.x)*dx+(y-a.y)*dy)/(dx*dx+dy*dy);
+    return t>=0&&t<=1&&Math.hypot(x-a.x-t*dx,y-a.y-t*dy)<4;
+  });
+  $('flat').title=line?'PREDICTION · '+line.e.r:'';
+};
+$('tip').textContent='Click a node to inspect its sources.';
+const escapeHTML=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function start3D(){
+  if(typeof ForceGraph3D==='undefined'||typeof THREE==='undefined')return;
+  try{
+    const g=ForceGraph3D()($('g')).width($('stage').clientWidth).height($('stage').clientHeight)
+      .backgroundColor('#0b0f17').nodeId('id').nodeResolution(8).nodeRelSize(1)
+      .nodeVal(n=>radius(n)**3).nodeColor(n=>pathNodes.has(n.id)?'#ebffff':DC[n.d]||'#aaa')
+      .nodeLabel(n=>escapeHTML(n.name)).onNodeClick(focus).cooldownTicks(75)
+      .nodeThreeObject(n=>(n.ms==='UNMEASURED'||n.t==='gap')?new THREE.Mesh(new THREE.OctahedronGeometry(radius(n)),new THREE.MeshBasicMaterial({color:pathNodes.has(n.id)?'#fff':DC[n.d]||'#aaa',wireframe:true})):null)
+      .linkLabel(l=>escapeHTML(l.e.k==='prediction'?'PREDICTION · '+l.e.r:l.e.r||l.e.k))
+      .linkColor(l=>pathEdges.has(l.e)?'#ceffff':'#78899c').linkOpacity(.52)
+      .linkWidth(l=>pathEdges.has(l.e)?2:0)
+      .linkThreeObject(l=>l.e.k==='prediction'?new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(),new THREE.Vector3()]),new THREE.LineDashedMaterial({color:0xff7ad9,dashSize:3,gapSize:2})):null)
+      .linkPositionUpdate((obj,{start,end},l)=>{
+        if(l.e.k!=='prediction')return false;
+        const pos=obj.geometry.attributes.position;
+        pos.setXYZ(0,start.x,start.y,start.z);pos.setXYZ(1,end.x,end.y,end.z);
+        pos.needsUpdate=true;obj.computeLineDistances();return true;
+      });
+    g.d3Force('country',alpha=>{
+      for(const n of shown){
+        const p=cluster.get(n.c),k=.018*alpha;
+        n.vx+=(p.x-n.x)*k;n.vy+=(p.y-n.y)*k;n.vz+=(p.z-n.z)*k;
+      }
+    });
+    g.d3Force('charge').strength(-26);g.d3Force('link').distance(32).strength(.12);
+    graph=g;refresh();$('flat').hidden=true;
+    graph.cameraPosition({x:0,y:0,z:1150});fit();
+    $('tip').textContent='Drag to rotate · Scroll to zoom · Click for sources';
+  }catch(error){graph=null;$('g').replaceChildren();$('flat').hidden=false;drawFlat()}
+}
+new ResizeObserver(()=>{if(graph){graph.width($('stage').clientWidth).height($('stage').clientHeight)}else drawFlat()}).observe($('stage'));
+refresh();window.addEventListener('DOMContentLoaded',start3D);
+</script></body></html>

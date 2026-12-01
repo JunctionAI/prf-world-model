@@ -1,0 +1,1141 @@
+{
+  "build_date": "2026-12-02",
+  "as_of": "2026-12-02",
+  "fx_date": "2026-12-01",
+  "fx_source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  "nodes": 3692,
+  "edges": 3688,
+  "predicted_edges": 50,
+  "nodes_by_type": {
+    "company": 1054,
+    "person": 2433,
+    "government_body": 28,
+    "capital_pool": 140,
+    "network": 8,
+    "holding_structure": 3,
+    "gap": 6,
+    "state": 20
+  },
+  "nodes_by_country": {
+    "NZ": 743,
+    "US": 1710,
+    "GB": 271,
+    "FR": 160,
+    "IE": 35,
+    "XX": 214,
+    "ID": 23,
+    "CH": 84,
+    "RU": 14,
+    "CA": 20,
+    "IS": 1,
+    "JP": 22,
+    "DE": 134,
+    "NO": 3,
+    "SA": 13,
+    "BE": 18,
+    "MN": 1,
+    "CL": 4,
+    "GH": 1,
+    "GA": 1,
+    "NL": 44,
+    "CN": 9,
+    "CV": 1,
+    "FI": 3,
+    "ES": 20,
+    "AU": 14,
+    "BR": 6,
+    "QA": 2,
+    "KR": 8,
+    "AO": 1,
+    "NR": 1,
+    "KW": 1,
+    "DK": 12,
+    "KZ": 7,
+    "IL": 8,
+    "ZA": 4,
+    "IT": 11,
+    "LU": 8,
+    "IN": 5,
+    "AE": 4,
+    "AR": 4,
+    "AZ": 2,
+    "TR": 10,
+    "UA": 2,
+    "SG": 17,
+    "EG": 1,
+    "TW": 3,
+    "KI": 1,
+    "TL": 1,
+    "TV": 1,
+    "SE": 1,
+    "MX": 2,
+    "LY": 1,
+    "HK": 1,
+    "MY": 2,
+    "NG": 1,
+    "OM": 1
+  },
+  "nodes_by_direction": {
+    "health": 307,
+    "ai_tech": 505,
+    "transport": 155,
+    "energy_infra": 327,
+    "capital": 713,
+    "primary": 212,
+    "consumer": 364,
+    "property": 106,
+    "industrial": 834,
+    "government": 139,
+    "network": 30
+  },
+  "edges_by_type": {
+    "directs": 2326,
+    "executive_of": 587,
+    "employed_by": 10,
+    "appointed_by": 2,
+    "owns_pct": 34,
+    "capital_flow": 1,
+    "partners_with": 2,
+    "invests_in": 3,
+    "member_of": 3,
+    "appoints_board": 18,
+    "owns": 659,
+    "leads": 43
+  },
+  "top_orgs": [
+    {
+      "entity_id": "wd-Q30",
+      "name": "United States",
+      "mass_value": "30769700000000",
+      "mass_unit": "USD GDP (current US$)",
+      "mass_status": "MEASURED",
+      "mass_usd": 30769700000000.0,
+      "mass_norm": 7.488123261961475
+    },
+    {
+      "entity_id": "wd-Q458",
+      "name": "European Union",
+      "mass_value": "21243212570163.3",
+      "mass_unit": "USD GDP (current US$)",
+      "mass_status": "MEASURED",
+      "mass_usd": 21243212570163.3,
+      "mass_norm": 7.327220194894954
+    },
+    {
+      "entity_id": "wd-Q148",
+      "name": "People's Republic of China",
+      "mass_value": "19498039388042.6",
+      "mass_unit": "USD GDP (current US$)",
+      "mass_status": "MEASURED",
+      "mass_usd": 19498039388042.6,
+      "mass_norm": 7.289990943374674
+    },
+    {
+      "entity_id": "wd-Q219635",
+      "name": "BlackRock",
+      "mass_value": "15488263000000",
+      "mass_unit": "USD AUM",
+      "mass_status": "MEASURED",
+      "mass_usd": 15488263000000.0,
+      "mass_norm": 7.190002714607848
+    },
+    {
+      "entity_id": "wd-Q7603552",
+      "name": "State Street Investment Management",
+      "mass_value": "6306000000000",
+      "mass_unit": "USD AUM",
+      "mass_status": "MEASURED",
+      "mass_usd": 6306000000000.0,
+      "mass_norm": 6.7997539664118865
+    },
+    {
+      "entity_id": "wd-Q6104286",
+      "name": "J.P. Morgan Asset Management",
+      "mass_value": "5200000000000",
+      "mass_unit": "USD AUM",
+      "mass_status": "MEASURED",
+      "mass_usd": 5200000000000.0,
+      "mass_norm": 6.7160033436347994
+    },
+    {
+      "entity_id": "wd-Q312",
+      "name": "Apple Inc.",
+      "mass_value": "5177000000000",
+      "mass_unit": "USD market capitalisation (Wikidata)",
+      "mass_status": "MEASURED",
+      "mass_usd": 5177000000000.0,
+      "mass_norm": 6.714078164981856
+    },
+    {
+      "entity_id": "wd-Q183",
+      "name": "Germany",
+      "mass_value": "5050922925047.05",
+      "mass_unit": "USD GDP (current US$)",
+      "mass_status": "MEASURED",
+      "mass_usd": 5050922925047.05,
+      "mass_norm": 6.703370741412339
+    },
+    {
+      "entity_id": "wd-Q17",
+      "name": "Japan",
+      "mass_value": "4435162999976.94",
+      "mass_unit": "USD GDP (current US$)",
+      "mass_status": "MEASURED",
+      "mass_usd": 4435162999976.94,
+      "mass_norm": 6.646909585540843
+    },
+    {
+      "entity_id": "org-goldman-sachs-asset-management",
+      "name": "Goldman Sachs Asset Management",
+      "mass_value": "4097000000000",
+      "mass_unit": "USD assets under supervision",
+      "mass_status": "MEASURED",
+      "mass_usd": 4097000000000.0,
+      "mass_norm": 6.612465963953142
+    },
+    {
+      "entity_id": "wd-Q145",
+      "name": "United Kingdom",
+      "mass_value": "4002587541846.01",
+      "mass_unit": "USD GDP (current US$)",
+      "mass_status": "MEASURED",
+      "mass_usd": 4002587541846.01,
+      "mass_norm": 6.602340839285876
+    },
+    {
+      "entity_id": "wd-Q668",
+      "name": "India",
+      "mass_value": "3956067115771.63",
+      "mass_unit": "USD GDP (current US$)",
+      "mass_status": "MEASURED",
+      "mass_usd": 3956067115771.63,
+      "mass_norm": 6.597263650913517
+    },
+    {
+      "entity_id": "wd-Q2283",
+      "name": "Microsoft",
+      "mass_value": "3890000000000",
+      "mass_unit": "USD market capitalisation (Wikidata)",
+      "mass_status": "MEASURED",
+      "mass_usd": 3890000000000.0,
+      "mass_norm": 6.589949601325708
+    },
+    {
+      "entity_id": "wd-Q182477",
+      "name": "Nvidia",
+      "mass_value": "3634000000000",
+      "mass_unit": "USD market capitalisation (Wikidata)",
+      "mass_status": "MEASURED",
+      "mass_usd": 3634000000000.0,
+      "mass_norm": 6.560384922972016
+    },
+    {
+      "entity_id": "wd-Q505275",
+      "name": "Capital Group",
+      "mass_value": "3600000000000",
+      "mass_unit": "USD AUM",
+      "mass_status": "MEASURED",
+      "mass_usd": 3600000000000.0,
+      "mass_norm": 6.556302500767288
+    },
+    {
+      "entity_id": "wd-Q20800404",
+      "name": "Alphabet Inc.",
+      "mass_value": "3436000000000",
+      "mass_unit": "USD market capitalisation (Wikidata)",
+      "mass_status": "MEASURED",
+      "mass_usd": 3436000000000.0,
+      "mass_norm": 6.536053155159205
+    },
+    {
+      "entity_id": "wd-Q142",
+      "name": "France",
+      "mass_value": "3366315927447.33",
+      "mass_unit": "USD GDP (current US$)",
+      "mass_status": "MEASURED",
+      "mass_usd": 3366315927447.33,
+      "mass_norm": 6.5271548719215975
+    },
+    {
+      "entity_id": "wd-Q3884",
+      "name": "Amazon",
+      "mass_value": "2883000000000",
+      "mass_unit": "USD market capitalisation (Wikidata)",
+      "mass_status": "MEASURED",
+      "mass_usd": 2883000000000.0,
+      "mass_norm": 6.459844642388207
+    },
+    {
+      "entity_id": "wd-Q2844522",
+      "name": "Amundi",
+      "mass_value": "2579000000000",
+      "mass_unit": "EUR assets under management",
+      "mass_status": "MEASURED",
+      "mass_usd": 2812915300000.0,
+      "mass_norm": 6.449156655273475
+    },
+    {
+      "entity_id": "wd-Q12184791",
+      "name": "Old-Age, Survivors, and Disability Insurance",
+      "mass_value": "2721500000000",
+      "mass_unit": "USD asset reserves",
+      "mass_status": "MEASURED",
+      "mass_usd": 2721500000000.0,
+      "mass_norm": 6.434808338653093
+    },
+    {
+      "entity_id": "wd-Q159",
+      "name": "Russia",
+      "mass_value": "2561310169358.74",
+      "mass_unit": "USD GDP (current US$)",
+      "mass_status": "MEASURED",
+      "mass_usd": 2561310169358.74,
+      "mass_norm": 6.408462173815712
+    },
+    {
+      "entity_id": "wd-Q38",
+      "name": "Italy",
+      "mass_value": "2551556954100.35",
+      "mass_unit": "USD GDP (current US$)",
+      "mass_status": "MEASURED",
+      "mass_usd": 2551556954100.35,
+      "mass_norm": 6.406805266799328
+    },
+    {
+      "entity_id": "wd-Q522617",
+      "name": "Invesco",
+      "mass_value": "2453500000000",
+      "mass_unit": "USD AUM",
+      "mass_status": "MEASURED",
+      "mass_usd": 2453500000000.0,
+      "mass_norm": 6.389786062316935
+    },
+    {
+      "entity_id": "wd-Q487292",
+      "name": "Allianz (asset management: PIMCO + Allianz Global Investors)",
+      "mass_value": "2200000000000",
+      "mass_unit": "EUR third-party assets under management",
+      "mass_status": "MEASURED",
+      "mass_usd": 2399540000000.0,
+      "mass_norm": 6.380127993957743
+    },
+    {
+      "entity_id": "wd-Q16",
+      "name": "Canada",
+      "mass_value": "2319899772425.92",
+      "mass_unit": "USD GDP (current US$)",
+      "mass_status": "MEASURED",
+      "mass_usd": 2319899772425.92,
+      "mass_norm": 6.365469222294939
+    }
+  ],
+  "top_people": [
+    {
+      "entity_id": "wd-Q43274",
+      "name": "Charles III",
+      "mass_value": 57.668175,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 57.668175
+    },
+    {
+      "entity_id": "wd-Q18386868",
+      "name": "Charlie Scharf",
+      "mass_value": 49.355977,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 49.355977
+    },
+    {
+      "entity_id": "wd-Q115649193",
+      "name": "C. C. Wei",
+      "mass_value": 41.051078,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 41.051078
+    },
+    {
+      "entity_id": "wd-Q25464528",
+      "name": "Rosan Roeslani",
+      "mass_value": 40.605807,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 40.605807
+    },
+    {
+      "entity_id": "wd-Q37181",
+      "name": "Luiz Inácio Lula da Silva",
+      "mass_value": 38.147518,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 38.147518
+    },
+    {
+      "entity_id": "wd-Q6779013",
+      "name": "Mary Barra",
+      "mass_value": 37.860389,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 37.860389
+    },
+    {
+      "entity_id": "wd-Q12612463",
+      "name": "Lee Jae Myung",
+      "mass_value": 37.634357,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 37.634357
+    },
+    {
+      "entity_id": "wd-Q52272598",
+      "name": "Stephen Squeri",
+      "mass_value": 37.286688,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 37.286688
+    },
+    {
+      "entity_id": "wd-Q39259",
+      "name": "Recep Tayyip Erdoğan",
+      "mass_value": 37.220308,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 37.220308
+    },
+    {
+      "entity_id": "wd-Q2107268",
+      "name": "Prabowo Subianto",
+      "mass_value": 36.960366,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 36.960366
+    },
+    {
+      "entity_id": "wd-Q367825",
+      "name": "Salman bin Abdulaziz Al Saud",
+      "mass_value": 36.637029,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 36.637029
+    },
+    {
+      "entity_id": "wd-Q73185799",
+      "name": "Enrique Lores",
+      "mass_value": 35.699184,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 35.699184
+    },
+    {
+      "entity_id": "wd-Q52395487",
+      "name": "Javier Milei",
+      "mass_value": 35.006898,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 35.006898
+    },
+    {
+      "entity_id": "wd-Q47672827",
+      "name": "Tan Hock Eng",
+      "mass_value": 33.888864,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 33.888864
+    },
+    {
+      "entity_id": "wd-Q1148669",
+      "name": "Cyril Ramaphosa",
+      "mass_value": 33.783692,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 33.783692
+    },
+    {
+      "entity_id": "wd-Q5214356",
+      "name": "Dan Schulman",
+      "mass_value": 32.862764,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 32.862764
+    },
+    {
+      "entity_id": "wd-Q118706826",
+      "name": "David A. Ricks",
+      "mass_value": 31.516802,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 31.516802
+    },
+    {
+      "entity_id": "wd-Q18379146",
+      "name": "Bruce Broussard",
+      "mass_value": 31.492551,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 31.492551
+    },
+    {
+      "entity_id": "wd-Q709063",
+      "name": "Arthur D. Levinson",
+      "mass_value": 30.213352,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 30.213352
+    },
+    {
+      "entity_id": "wd-Q27839505",
+      "name": "James Quincey",
+      "mass_value": 30.144847,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 30.144847
+    },
+    {
+      "entity_id": "wd-Q56042353",
+      "name": "Ramon Laguarta",
+      "mass_value": 29.906198,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 29.906198
+    },
+    {
+      "entity_id": "wd-Q2622748",
+      "name": "Shantanu Narayen",
+      "mass_value": 29.274545,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 29.274545
+    },
+    {
+      "entity_id": "wd-Q4970379",
+      "name": "Phebe Novakovic",
+      "mass_value": 28.868699,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 28.868699
+    },
+    {
+      "entity_id": "wd-Q27735066",
+      "name": "Jim Umpleby",
+      "mass_value": 27.949024,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 27.949024
+    },
+    {
+      "entity_id": "wd-Q58345040",
+      "name": "Robyn Denholm",
+      "mass_value": 27.84638,
+      "mass_unit": "DERIVED sum of role weight × organisation mass score",
+      "mass_status": "DERIVED",
+      "mass_usd": "",
+      "mass_norm": 27.84638
+    }
+  ],
+  "anchors": 913,
+  "measured_anchors": 244,
+  "persons_with_net_worth": 76,
+  "anchors_with_stale_mass": [
+    {
+      "entity_id": "wd-Q1024454",
+      "name": "CSX Corporation",
+      "mass_date": "2025-05-15",
+      "mass_source": "https://www.wikidata.org/entity/Q1024454"
+    },
+    {
+      "entity_id": "wd-Q111759432",
+      "name": "Reddit Inc.",
+      "mass_date": "2025-05-01",
+      "mass_source": "https://www.wikidata.org/entity/Q111759432"
+    },
+    {
+      "entity_id": "wd-Q1141267",
+      "name": "Thomson Reuters",
+      "mass_date": "2021-08-24",
+      "mass_source": "https://www.wikidata.org/entity/Q1141267"
+    },
+    {
+      "entity_id": "wd-Q114562424",
+      "name": "Louisiana Education Quality Trust Fund",
+      "mass_date": "UNDATED",
+      "mass_source": "https://www.wikidata.org/entity/Q114562424"
+    },
+    {
+      "entity_id": "wd-Q11463",
+      "name": "Adobe",
+      "mass_date": "2022-02-02",
+      "mass_source": "https://www.wikidata.org/entity/Q11463"
+    },
+    {
+      "entity_id": "wd-Q1192211",
+      "name": "Strategy",
+      "mass_date": "2025-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q1192211"
+    },
+    {
+      "entity_id": "wd-Q12184791",
+      "name": "Old-Age, Survivors, and Disability Insurance",
+      "mass_date": "2024-12-31",
+      "mass_source": "https://www.congress.gov/crs_external_products/IF/HTML/IF13045.web.html"
+    },
+    {
+      "entity_id": "wd-Q122141",
+      "name": "Vodafone",
+      "mass_date": "2022-02-22",
+      "mass_source": "https://www.wikidata.org/entity/Q122141"
+    },
+    {
+      "entity_id": "wd-Q1284261",
+      "name": "Nornickel",
+      "mass_date": "2019-12-31",
+      "mass_source": "https://www.wikidata.org/entity/Q1284261"
+    },
+    {
+      "entity_id": "wd-Q1359568",
+      "name": "Alibaba Group",
+      "mass_date": "2022-02-01",
+      "mass_source": "https://www.wikidata.org/entity/Q1359568"
+    },
+    {
+      "entity_id": "wd-Q1383669",
+      "name": "Exelon",
+      "mass_date": "2023-04-23",
+      "mass_source": "https://www.wikidata.org/entity/Q1383669"
+    },
+    {
+      "entity_id": "wd-Q140695977",
+      "name": "T-Pension",
+      "mass_date": "2025-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q140695977"
+    },
+    {
+      "entity_id": "wd-Q1425316",
+      "name": "SLB",
+      "mass_date": "UNDATED",
+      "mass_source": "https://www.wikidata.org/entity/Q1425316"
+    },
+    {
+      "entity_id": "wd-Q1431486",
+      "name": "Orange",
+      "mass_date": "2022-02-22",
+      "mass_source": "https://www.wikidata.org/entity/Q1431486"
+    },
+    {
+      "entity_id": "wd-Q1485061",
+      "name": "GE Aerospace",
+      "mass_date": "2021-08-26",
+      "mass_source": "https://www.wikidata.org/entity/Q1485061"
+    },
+    {
+      "entity_id": "wd-Q154037",
+      "name": "TotalEnergies",
+      "mass_date": "2017-12-31",
+      "mass_source": "https://www.wikidata.org/entity/Q154037"
+    },
+    {
+      "entity_id": "wd-Q156644",
+      "name": "Raytheon",
+      "mass_date": "2016-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q156644"
+    },
+    {
+      "entity_id": "wd-Q1571175",
+      "name": "Qatar Investment Authority",
+      "mass_date": "2024-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q1571175"
+    },
+    {
+      "entity_id": "wd-Q160229",
+      "name": "Telefónica",
+      "mass_date": "2015-03-22",
+      "mass_source": "https://www.wikidata.org/entity/Q160229"
+    },
+    {
+      "entity_id": "wd-Q1645081",
+      "name": "Nucor",
+      "mass_date": "2025-05-01",
+      "mass_source": "https://www.wikidata.org/entity/Q1645081"
+    },
+    {
+      "entity_id": "wd-Q170416",
+      "name": "Koninklijke Philips NV",
+      "mass_date": "2022-02-02",
+      "mass_source": "https://www.wikidata.org/entity/Q170416"
+    },
+    {
+      "entity_id": "wd-Q173941",
+      "name": "Electronic Arts",
+      "mass_date": "2025-05-01",
+      "mass_source": "https://www.wikidata.org/entity/Q173941"
+    },
+    {
+      "entity_id": "wd-Q174769",
+      "name": "United Airlines",
+      "mass_date": "2019-01-24",
+      "mass_source": "https://www.wikidata.org/entity/Q174769"
+    },
+    {
+      "entity_id": "wd-Q1776022",
+      "name": "Equinor ASA",
+      "mass_date": "2023-02-01",
+      "mass_source": "https://www.wikidata.org/entity/Q1776022"
+    },
+    {
+      "entity_id": "wd-Q18164914",
+      "name": "Greater Manchester Pension Fund",
+      "mass_date": "2025-03-31",
+      "mass_source": "https://www.gmpf.org.uk/getmedia/d99d16f4-a33d-4dc6-ac64-0bcedc99b21f/Greater-Manchester-Pension-Fund-2025-Valuation-Report.pdf"
+    },
+    {
+      "entity_id": "wd-Q18224",
+      "name": "Maersk",
+      "mass_date": "2018-12-31",
+      "mass_source": "https://www.wikidata.org/entity/Q18224"
+    },
+    {
+      "entity_id": "wd-Q18405438",
+      "name": "NPF of Sberbank",
+      "mass_date": "2025-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q18405438"
+    },
+    {
+      "entity_id": "wd-Q188920",
+      "name": "Delta Air Lines",
+      "mass_date": "2019-01-24",
+      "mass_source": "https://www.wikidata.org/entity/Q188920"
+    },
+    {
+      "entity_id": "wd-Q190464",
+      "name": "HSBC",
+      "mass_date": "2018-08-12",
+      "mass_source": "https://www.wikidata.org/entity/Q190464"
+    },
+    {
+      "entity_id": "wd-Q191715",
+      "name": "WarnerMedia",
+      "mass_date": "2017-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q191715"
+    },
+    {
+      "entity_id": "wd-Q193412",
+      "name": "Texas Instruments",
+      "mass_date": "2022-02-18",
+      "mass_source": "https://www.wikidata.org/entity/Q193412"
+    },
+    {
+      "entity_id": "wd-Q19681433",
+      "name": "Kraft Heinz",
+      "mass_date": "2022-02-23",
+      "mass_source": "https://www.wikidata.org/entity/Q19681433"
+    },
+    {
+      "entity_id": "wd-Q19923099",
+      "name": "Hewlett Packard Enterprise",
+      "mass_date": "2017-07-14",
+      "mass_source": "https://www.wikidata.org/entity/Q19923099"
+    },
+    {
+      "entity_id": "wd-Q2037125",
+      "name": "State Street Corporation",
+      "mass_date": "2023-04-14",
+      "mass_source": "https://www.wikidata.org/entity/Q2037125"
+    },
+    {
+      "entity_id": "wd-Q206921",
+      "name": "Pfizer",
+      "mass_date": "2025-05-15",
+      "mass_source": "https://www.wikidata.org/entity/Q206921"
+    },
+    {
+      "entity_id": "wd-Q20858163",
+      "name": "Norfolk Southern Corporation",
+      "mass_date": "2025-05-15",
+      "mass_source": "https://www.wikidata.org/entity/Q20858163"
+    },
+    {
+      "entity_id": "wd-Q21404084",
+      "name": "HP Inc.",
+      "mass_date": "2017-07-08",
+      "mass_source": "https://www.wikidata.org/entity/Q21404084"
+    },
+    {
+      "entity_id": "wd-Q214346",
+      "name": "Viacom",
+      "mass_date": "2021-04-22",
+      "mass_source": "https://www.wikidata.org/entity/Q214346"
+    },
+    {
+      "entity_id": "wd-Q217583",
+      "name": "Berkshire Hathaway",
+      "mass_date": "2021-08-26",
+      "mass_source": "https://www.wikidata.org/entity/Q217583"
+    },
+    {
+      "entity_id": "wd-Q247489",
+      "name": "Merck & Co.",
+      "mass_date": "2017-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q247489"
+    },
+    {
+      "entity_id": "wd-Q26311",
+      "name": "Aflac",
+      "mass_date": "2021-11-14",
+      "mass_source": "https://www.wikidata.org/entity/Q26311"
+    },
+    {
+      "entity_id": "wd-Q306764",
+      "name": "Abbott Laboratories",
+      "mass_date": "2016-03-02",
+      "mass_source": "https://www.wikidata.org/entity/Q306764"
+    },
+    {
+      "entity_id": "wd-Q30873",
+      "name": "Q30873",
+      "mass_date": "2021-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q30873"
+    },
+    {
+      "entity_id": "wd-Q3257938",
+      "name": "Westinghouse Air Brake Company",
+      "mass_date": "2025-05-15",
+      "mass_source": "https://www.wikidata.org/entity/Q3257938"
+    },
+    {
+      "entity_id": "wd-Q333718",
+      "name": "Johnson & Johnson",
+      "mass_date": "2021-06-23",
+      "mass_source": "https://www.wikidata.org/entity/Q333718"
+    },
+    {
+      "entity_id": "wd-Q334800",
+      "name": "PepsiCo",
+      "mass_date": "2025-05-01",
+      "mass_source": "https://www.wikidata.org/entity/Q334800"
+    },
+    {
+      "entity_id": "wd-Q37158",
+      "name": "Starbucks",
+      "mass_date": "2022-02-18",
+      "mass_source": "https://www.wikidata.org/entity/Q37158"
+    },
+    {
+      "entity_id": "wd-Q380",
+      "name": "Meta Platforms",
+      "mass_date": "2025-05-01",
+      "mass_source": "https://www.wikidata.org/entity/Q380"
+    },
+    {
+      "entity_id": "wd-Q38076",
+      "name": "McDonald's",
+      "mass_date": "2021-04-08",
+      "mass_source": "https://www.wikidata.org/entity/Q38076"
+    },
+    {
+      "entity_id": "wd-Q4087906",
+      "name": "Q4087906",
+      "mass_date": "2025-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q4087906"
+    },
+    {
+      "entity_id": "wd-Q41187",
+      "name": "Sony Group",
+      "mass_date": "2022-02-01",
+      "mass_source": "https://www.wikidata.org/entity/Q41187"
+    },
+    {
+      "entity_id": "wd-Q4131809",
+      "name": "Gazfond",
+      "mass_date": "2024-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q4131809"
+    },
+    {
+      "entity_id": "wd-Q44294",
+      "name": "Ford Motor Company",
+      "mass_date": "2025-05-01",
+      "mass_source": "https://www.wikidata.org/entity/Q44294"
+    },
+    {
+      "entity_id": "wd-Q459965",
+      "name": "Caterpillar Inc.",
+      "mass_date": "2018-04-13",
+      "mass_source": "https://www.wikidata.org/entity/Q459965"
+    },
+    {
+      "entity_id": "wd-Q483915",
+      "name": "Nike",
+      "mass_date": "2025-05-01",
+      "mass_source": "https://www.wikidata.org/entity/Q483915"
+    },
+    {
+      "entity_id": "wd-Q487907",
+      "name": "Bank of America",
+      "mass_date": "2023-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q487907"
+    },
+    {
+      "entity_id": "wd-Q48872",
+      "name": "Eaton Corporation",
+      "mass_date": "2023-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q48872"
+    },
+    {
+      "entity_id": "wd-Q507154",
+      "name": "Novartis",
+      "mass_date": "2017-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q507154"
+    },
+    {
+      "entity_id": "wd-Q52825",
+      "name": "ABB Group",
+      "mass_date": "2022-07-15",
+      "mass_source": "https://www.wikidata.org/entity/Q52825"
+    },
+    {
+      "entity_id": "wd-Q53268",
+      "name": "Toyota",
+      "mass_date": "2025-05-01",
+      "mass_source": "https://www.wikidata.org/entity/Q53268"
+    },
+    {
+      "entity_id": "wd-Q5453752",
+      "name": "First Republic Bank",
+      "mass_date": "2021-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q5453752"
+    },
+    {
+      "entity_id": "wd-Q5476713",
+      "name": "21st Century Fox",
+      "mass_date": "2016-08-01",
+      "mass_source": "https://www.wikidata.org/entity/Q5476713"
+    },
+    {
+      "entity_id": "wd-Q58024",
+      "name": "eBay",
+      "mass_date": "2014-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q58024"
+    },
+    {
+      "entity_id": "wd-Q5842736",
+      "name": "Corning Inc.",
+      "mass_date": "2017-06-30",
+      "mass_source": "https://www.wikidata.org/entity/Q5842736"
+    },
+    {
+      "entity_id": "wd-Q60269744",
+      "name": "Spotify Technology",
+      "mass_date": "2025-05-15",
+      "mass_source": "https://www.wikidata.org/entity/Q60269744"
+    },
+    {
+      "entity_id": "wd-Q624375",
+      "name": "CVS Health",
+      "mass_date": "2021-11-22",
+      "mass_source": "https://www.wikidata.org/entity/Q624375"
+    },
+    {
+      "entity_id": "wd-Q632240",
+      "name": "Eli Lilly and Company",
+      "mass_date": "2025-05-01",
+      "mass_source": "https://www.wikidata.org/entity/Q632240"
+    },
+    {
+      "entity_id": "wd-Q63327",
+      "name": "Airbnb",
+      "mass_date": "2023-02-14",
+      "mass_source": "https://www.wikidata.org/entity/Q63327"
+    },
+    {
+      "entity_id": "wd-Q663596",
+      "name": "Gilead Sciences",
+      "mass_date": "2019-06-28",
+      "mass_source": "https://www.wikidata.org/entity/Q663596"
+    },
+    {
+      "entity_id": "wd-Q7128508",
+      "name": "Palo Alto Networks",
+      "mass_date": "2024-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q7128508"
+    },
+    {
+      "entity_id": "wd-Q715583",
+      "name": "Costco",
+      "mass_date": "2023-02-21",
+      "mass_source": "https://www.wikidata.org/entity/Q715583"
+    },
+    {
+      "entity_id": "wd-Q725793",
+      "name": "Union Pacific Railroad",
+      "mass_date": "2025-05-15",
+      "mass_source": "https://www.wikidata.org/entity/Q725793"
+    },
+    {
+      "entity_id": "wd-Q7501150",
+      "name": "Shopify",
+      "mass_date": "2022-01-05",
+      "mass_source": "https://www.wikidata.org/entity/Q7501150"
+    },
+    {
+      "entity_id": "wd-Q780442",
+      "name": "Uber",
+      "mass_date": "2025-05-15",
+      "mass_source": "https://www.wikidata.org/entity/Q780442"
+    },
+    {
+      "entity_id": "wd-Q80978",
+      "name": "Hewlett-Packard",
+      "mass_date": "2017-07-08",
+      "mass_source": "https://www.wikidata.org/entity/Q80978"
+    },
+    {
+      "entity_id": "wd-Q81230",
+      "name": "Siemens",
+      "mass_date": "2021-08-24",
+      "mass_source": "https://www.wikidata.org/entity/Q81230"
+    },
+    {
+      "entity_id": "wd-Q81965",
+      "name": "General Motors",
+      "mass_date": "2025-05-01",
+      "mass_source": "https://www.wikidata.org/entity/Q81965"
+    },
+    {
+      "entity_id": "wd-Q864407",
+      "name": "The Home Depot",
+      "mass_date": "2020-01-01",
+      "mass_source": "https://www.wikidata.org/entity/Q864407"
+    },
+    {
+      "entity_id": "wd-Q868587",
+      "name": "S&P Global",
+      "mass_date": "2019-05-24",
+      "mass_source": "https://www.wikidata.org/entity/Q868587"
+    },
+    {
+      "entity_id": "wd-Q898208",
+      "name": "Honeywell",
+      "mass_date": "2022-12-24",
+      "mass_source": "https://www.wikidata.org/entity/Q898208"
+    },
+    {
+      "entity_id": "wd-Q899010",
+      "name": "Mylan",
+      "mass_date": "2017-05-01",
+      "mass_source": "https://www.wikidata.org/entity/Q899010"
+    },
+    {
+      "entity_id": "wd-Q910866",
+      "name": "Humana",
+      "mass_date": "2017-06-21",
+      "mass_source": "https://www.wikidata.org/entity/Q910866"
+    },
+    {
+      "entity_id": "wd-Q931032",
+      "name": "Kinder Morgan",
+      "mass_date": "2023-04-14",
+      "mass_source": "https://www.wikidata.org/entity/Q931032"
+    },
+    {
+      "entity_id": "wd-Q973454",
+      "name": "Libyan Investment Authority",
+      "mass_date": "2024-12-31",
+      "mass_source": "https://lia.ly/en/media_releases/libyan-investment-authoritys-statementregarding-its-financial-performance-for-the-year-2024/"
+    },
+    {
+      "entity_id": "wd-Q97439162",
+      "name": "Stellantis",
+      "mass_date": "2025-05-01",
+      "mass_source": "https://www.wikidata.org/entity/Q97439162"
+    },
+    {
+      "entity_id": "wd-Q1824816",
+      "name": "China Investment Corporation",
+      "mass_date": "2024-12-31",
+      "mass_source": "https://www.china-inv.cn/chinainven/Media/2025-12/1002912.shtml"
+    },
+    {
+      "entity_id": "wd-Q28745990",
+      "name": "Türkiye Wealth Fund",
+      "mass_date": "2024-12-31",
+      "mass_source": "https://www.tvf.com.tr/uploads/file/tvf-newsletter-july-december-2025.pdf"
+    },
+    {
+      "entity_id": "wd-Q7015766",
+      "name": "New Zealand Superannuation Fund",
+      "mass_date": "2026-12-02",
+      "mass_source": "https://www.nzsuperfund.nz/"
+    },
+    {
+      "entity_id": "wd-Q7691212",
+      "name": "Teacher Retirement System of Texas",
+      "mass_date": "2024-08-31",
+      "mass_source": "https://www.trs.texas.gov/files/2025-12/Fund-Insights.pdf"
+    },
+    {
+      "entity_id": "org-bureau-of-labor-funds",
+      "name": "Bureau of Labor Funds, Ministry of Labor (Taiwan)",
+      "mass_date": "2024-12-31",
+      "mass_source": "https://www.blf.gov.tw/media/yrqkby0i/2024-stewardship-report.pdf"
+    },
+    {
+      "entity_id": "wd-Q136430691",
+      "name": "North Carolina Retirement Systems (state pension fund)",
+      "mass_date": "2025-03-31",
+      "mass_source": "https://www.nctreasurer.gov/documents/files/imdinvestmentreports/quarterly-investment-report-qir-2025q1/open"
+    },
+    {
+      "entity_id": "org-ohio-public-employees-retirement-system",
+      "name": "Ohio Public Employees Retirement System (OPERS)",
+      "mass_date": "2024-12-31",
+      "mass_source": "https://www.opers.org/about/"
+    }
+  ],
+  "supplemental_fx": {
+    "AED": {
+      "usd_per_unit": 0.2722772277227723,
+      "date": "2025-12-31",
+      "source": "data/seed/global/verified-mass.csv (wd-Q55645212, notes)",
+      "derivation": "Mubadala FY2025 Annual Review AUM in billions: USD 385 / AED 1414. Approximate reporting-date rate from rounded amounts."
+    }
+  },
+  "missing_fx_currencies": {
+    "XAF": 1,
+    "RUB": 4,
+    "KZT": 1,
+    "OMR": 1,
+    "TWD": 1
+  },
+  "missing_fx": [
+    "wd-Q135410001",
+    "wd-Q140695977",
+    "wd-Q18405438",
+    "wd-Q4087906",
+    "wd-Q4131809",
+    "wd-Q4407014",
+    "wd-Q7603232",
+    "org-bureau-of-labor-funds"
+  ]
+}

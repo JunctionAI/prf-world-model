@@ -1,0 +1,23 @@
+{
+  "nodes": 2950,
+  "edges": 2897,
+  "anchors": 913,
+  "excluded": 3,
+  "nodes_by_type": {
+    "company": 951,
+    "capital_pool": 119,
+    "state": 20,
+    "government_body": 19,
+    "person": 1841
+  },
+  "edges_by_type": {
+    "owns": 659,
+    "directs": 1678,
+    "executive_of": 517,
+    "leads": 43
+  },
+  "measured_anchors": 244,
+  "persons_with_net_worth": 76,
+  "size_guard_applied": false,
+  "board_edges_dropped": 0
+}

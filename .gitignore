@@ -1,0 +1,8 @@
+local/
+local-restricted/
+raw/nz/*.html
+__pycache__/
+.venv/
+
+.vercel/
+site/.DS_Store

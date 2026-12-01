@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8"><title>PRF society map v1: New Zealand, mass x direction (public data, 2 Dec 2026)</title>
+<style>body{margin:0;background:#0b0f17;color:#e8edf5;font-family:Inter,Helvetica,Arial,sans-serif;overflow:hidden}
+#panel{position:absolute;top:12px;left:12px;z-index:5;background:rgba(10,14,22,.86);padding:12px 14px;border-radius:10px;width:340px;font-size:12px;line-height:1.45;max-height:94vh;overflow:auto}
+#panel h1{font-size:15px;margin:0 0 6px}.k{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+#info{position:absolute;bottom:12px;right:12px;z-index:5;background:rgba(10,14,22,.9);padding:10px 12px;border-radius:10px;font-size:12px;width:440px;max-height:46vh;overflow:auto;line-height:1.4}
+button{background:#1b2333;color:#e8edf5;border:1px solid #33405a;border-radius:6px;padding:4px 8px;margin:2px 2px 2px 0;font-size:11px;cursor:pointer}button.on{background:#2d4a7a}
+a{color:#8fb8ff;word-break:break-all}.mut{color:#9aa6bd}</style>
+<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+<script src="https://unpkg.com/three-spritetext@1.8.2/dist/three-spritetext.min.js"></script>
+<script src="https://unpkg.com/3d-force-graph@1.73.3/dist/3d-force-graph.min.js"></script>
+</head><body>
+<div id="panel"><h1>New Zealand society map: mass &times; direction</h1>
+<div class="mut">PRF world model, slice 1. Public data only (NZX board pages and market caps, Treasury Crown directors list, annual reports, association board pages), fetched 2 Dec 2026 NZDT. Public roles only, no contact details.</div>
+<div style="margin-top:8px"><b>Mass</b> = node size. Orgs: market cap, AUM or revenue (log scale). People: derived from the seats they hold, weighted by role and by the mass of each org. Wireframe = UNMEASURED.<br><b>Direction</b> = colour, and each node is pulled toward its direction pole. Arrows (toggle) point along the direction, length = mass.<br><b>Edges</b> = sourced public ties (boards, ownership %, capital flows, Crown appointment). <b>Dashed pink</b> = PREDICTIONS, not facts. <b>Red wireframe spheres</b> = gaps.</div>
+<div style="margin-top:8px" id="legend"></div>
+<div style="margin-top:8px"><button id="bPred">Predicted ties</button><button id="bArr">Direction arrows</button><button id="bAll">All single-seat directors</button><button id="bLab" class="on">Labels</button></div>
+<div style="margin-top:8px" id="counts"></div><div style="margin-top:8px" id="gaps"></div></div>
+<div id="info">Hover a node or edge for mass, direction and source. Drag to rotate, scroll to zoom, click a node to focus.</div>
+<div id="g"></div>
+<script>
+const DATA=__DATA__;
+const DC={ai_tech:'#22c3e6',capital:'#ffc83d',energy_infra:'#3ddc84',primary:'#a3e635',government:'#ff8a3d',health:'#ff4fd8',property:'#b58cff',consumer:'#4f8cff',transport:'#f2e27a',industrial:'#9aa6bd',network:'#ffffff'};
+const lg=document.getElementById('legend');Object.entries(DATA.dirs).forEach(([k,v])=>lg.innerHTML+=`<div><span class="k" style="background:${DC[k]}"></span>${v}</div>`);
+// direction poles on a sphere (fibonacci)
+const keys=Object.keys(DATA.dirs),R=340,POLE={};keys.forEach((k,i)=>{const y=1-(i+0.5)/keys.length*2,r=Math.sqrt(1-y*y),th=i*2.399963;POLE[k]={x:R*r*Math.cos(th),y:R*y*0.75,z:R*r*Math.sin(th)}});
+const byId={};DATA.nodes.forEach(n=>byId[n.id]=n);
+DATA.nodes.forEach(n=>{const p=POLE[n.d]||{x:0,y:0,z:0};n.x=p.x*0.6+(Math.random()-.5)*80;n.y=p.y*0.6+(Math.random()-.5)*80;n.z=p.z*0.6+(Math.random()-.5)*80;
+  if(n.id==='nz-org-junction-central-limited-junction-ai'||n.id==='p-tom-hall-taylor'){n.junction=true}});
+const isPerson=n=>n.t==='person';
+const core=n=>!isPerson(n)||(n.ot||0)>=2||n.m>=6||n.junction; // single-seat ordinary directors hidden by default
+let showPred=false,showArr=false,showAll=false,showLab=true;
+const links=DATA.links.concat(DATA.preds);
+const vis=n=>showAll||core(n);
+const lvis=l=>{const s=typeof l.source==='object'?l.source:byId[l.source],t=typeof l.target==='object'?l.target:byId[l.target];if(l.k==='pred'&&!showPred)return false;return vis(s)&&vis(t)};
+function size(n){if(n.t==='gap')return 30;if(n.junction)return 3;if(isPerson(n))return 0.6+Math.pow(n.m||0,1.25)*0.45;if(n.m==null)return 3;return 1.5+Math.pow(n.m,2.3)*1.2}
+const labelled=new Set(DATA.nodes.filter(n=>!isPerson(n)&&n.t!=='gap'&&n.m!=null).sort((a,b)=>b.m-a.m).slice(0,22).map(n=>n.id).concat(DATA.nodes.filter(isPerson).sort((a,b)=>(b.b||0)-(a.b||0)).slice(0,10).map(n=>n.id)).concat(['nz-org-junction-central-limited-junction-ai']));
+const fmt=v=>{if(v===''||v==null)return 'UNMEASURED';const x=+v;if(isNaN(x))return v;if(x>=1e9)return (x/1e9).toFixed(2)+'b';if(x>=1e6)return (x/1e6).toFixed(0)+'m';return x};
+function card(n){if(n.t==='gap')return `<b style="color:#ff8d8d">GAP: ${n.name}</b><br>${n.notes}`;
+ const ms=isPerson(n)?`Mass (DERIVED): ${n.mv} from ${n.ot} public role(s), ${n.seats} board seat(s)`:(n.ms==='MEASURED'?`Mass: ${fmt(n.mv)} ${n.mu} (${n.md})`:'Mass: UNMEASURED');
+ return `<b>${n.name}</b> <span class="mut">${n.t.replace('_',' ')}</span><br>Direction: <span style="color:${DC[n.d]}">${DATA.dirs[n.d]||n.d}</span><br>${ms}<br>${isPerson(n)?'Roles: '+n.notes+'<br>':''}Source: <a href="${n.src}" target="_blank">${n.src}</a>${n.s2&&n.s2!==n.src?'<br>Ties source: <a href="'+n.s2+'" target="_blank">'+n.s2+'</a>':''}${!isPerson(n)&&n.notes?'<br><span class="mut">'+n.notes+'</span>':''}<br><span class="mut">Betweenness ${n.b}</span>`}
+const LC={directs:'rgba(170,185,210,.5)',executive_of:'rgba(170,185,210,.6)',employed_by:'rgba(120,130,150,.25)',owns_pct:'rgba(255,200,61,.75)',capital_flow:'rgba(255,200,61,.95)',invests_in:'rgba(255,200,61,.6)',appoints_board:'rgba(255,138,61,.35)',appointed_by:'rgba(255,138,61,.6)',partners_with:'rgba(61,220,132,.6)',member_of:'rgba(255,255,255,.4)',gap:'rgba(255,77,77,.45)'};
+const arrows={};
+const Graph=ForceGraph3D()(document.getElementById('g')).backgroundColor('#0b0f17').graphData({nodes:DATA.nodes,links})
+ .nodeVal(size).nodeRelSize(4)
+ .nodeColor(n=>n.junction?'#ffffff':n.t==='gap'?'#ff4d4d':DC[n.d]||'#888').nodeOpacity(0.9)
+ .nodeVisibility(vis).linkVisibility(lvis)
+ .linkColor(l=>LC[l.k]||'rgba(150,150,150,.2)').linkWidth(l=>l.k==='owns_pct'||l.k==='capital_flow'?1.6:l.k==='invests_in'||l.k==='partners_with'?1:0.6)
+ .linkDirectionalArrowLength(l=>['owns_pct','capital_flow','invests_in','appoints_board'].includes(l.k)?5:0).linkDirectionalArrowRelPos(0.9)
+ .linkDirectionalParticles(l=>l.k==='capital_flow'?4:0).linkDirectionalParticleWidth(2)
+ .nodeLabel(n=>card(n)).linkLabel(l=>l.k==='pred'?`<div style="max-width:420px">${l.r}</div>`:`${l.k}${l.r?' ('+l.r+')':''}${l.v!==''?' '+l.v+' '+l.u:''}<br>${l.src}`)
+ .onNodeHover(n=>{document.getElementById('info').innerHTML=n?card(n):'Hover a node or edge for mass, direction and source.'})
+ .onLinkHover(l=>{if(l)document.getElementById('info').innerHTML=l.k==='pred'?'<b style="color:#ff7ad9">PREDICTED TIE (not a fact)</b><br>'+l.r:`<b>${l.k}</b> ${(l.source.name||'')} &rarr; ${(l.target.name||'')}<br>${l.r||''} ${l.v!==''?l.v+' '+l.u:''}<br>Source: <a href="${l.src}">${l.src}</a>`})
+ .onNodeClick(n=>{const d=90,r=1+d/Math.hypot(n.x,n.y,n.z);Graph.cameraPosition({x:n.x*r,y:n.y*r,z:n.z*r},n,1200)})
+ .nodeThreeObject(n=>{
+   const grp=new THREE.Group();
+   if(n.t==='gap'){grp.add(new THREE.Mesh(new THREE.SphereGeometry(26,16,12),new THREE.MeshBasicMaterial({color:0xff4d4d,wireframe:true,transparent:true,opacity:.4})));const t=new SpriteText('GAP: '+n.name);t.color='#ff9d9d';t.textHeight=10;t.position.y=34;grp.add(t);return grp}
+   if(!isPerson(n)&&n.m==null&&!n.junction){grp.add(new THREE.Mesh(new THREE.OctahedronGeometry(5),new THREE.MeshBasicMaterial({color:DC[n.d]||'#888',wireframe:true,transparent:true,opacity:.7})))}
+   if(n.junction){grp.add(new THREE.Mesh(new THREE.SphereGeometry(3.2,12,10),new THREE.MeshBasicMaterial({color:0xffffff})))}
+   if(labelled.has(n.id)){const t=new SpriteText(n.junction?'Junction (Tom)':n.name.replace(/ (Limited|Ltd|Corporation Limited|Group Limited|Holdings Limited|Co-operative Group Limited)$/,'').slice(0,34));t.color=n.junction?'#fff':isPerson(n)?'#cfe0ff':'#e8edf5';t.textHeight=isPerson(n)?7:10;t.position.y=Math.cbrt(size(n))*4+5;t.visible=showLab;t.userData.lab=1;grp.add(t)}
+   const ar=new THREE.ArrowHelper(new THREE.Vector3(1,0,0),new THREE.Vector3(0,0,0),10,new THREE.Color(DC[n.d]||'#888').getHex(),3,2);ar.visible=false;ar.userData.arr=1;grp.add(ar);arrows[n.id]=ar;
+   return grp})
+ .nodeThreeObjectExtend(n=>!(n.t==='gap'||(!isPerson(n)&&n.m==null)||n.junction))
+ .linkThreeObjectExtend(false)
+ .linkThreeObject(l=>{if(l.k!=='pred')return null;const g=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(),new THREE.Vector3()]);const m=new THREE.LineDashedMaterial({color:0xff7ad9,dashSize:3,gapSize:3,transparent:true,opacity:.85});return new THREE.Line(g,m)})
+ .linkPositionUpdate((obj,{start,end},l)=>{if(l.k!=='pred')return false;const p=obj.geometry.attributes.position;p.setXYZ(0,start.x,start.y,start.z);p.setXYZ(1,end.x,end.y,end.z);p.needsUpdate=true;obj.computeLineDistances();return true})
+ .onEngineTick(()=>{if(!showArr)return;DATA.nodes.forEach(n=>{const a=arrows[n.id];if(!a)return;const p=POLE[n.d];if(!p)return;const v=new THREE.Vector3(p.x-n.x,p.y-n.y,p.z-n.z);if(v.length()<1)v.set(0,1,0);v.normalize();a.setDirection(v);const L=6+(n.m||0)*(isPerson(n)?2.2:7);a.setLength(L,Math.min(6,L*.3),Math.min(4,L*.2))})});
+// physics: pull toward direction pole (direction), stronger for heavier nodes (mass x direction)
+function poleForce(alpha){DATA.nodes.forEach(n=>{const p=POLE[n.d];if(!p||n.t==='gap')return;const k=(isPerson(n)?0.012:0.02+0.006*(n.m||0))*alpha;n.vx+=(p.x-n.x)*k;n.vy+=(p.y-n.y)*k;n.vz+=(p.z-n.z)*k})}
+Graph.d3Force('pole',poleForce);
+Graph.d3Force('charge').strength(n=>n.t==='gap'?-60:-22);
+Graph.d3Force('link').distance(l=>l.k==='gap'?120:l.k==='pred'?60:l.k==='owns_pct'?70:30).strength(l=>l.k==='pred'?0:l.k==='gap'?0.02:0.35);
+function refresh(){Graph.nodeVisibility(vis).linkVisibility(lvis);DATA.nodes.forEach(n=>{const o=n.__threeObj;if(!o)return;o.traverse(c=>{if(c.userData&&c.userData.lab)c.visible=showLab;if(c.userData&&c.userData.arr)c.visible=showArr})});
+ const vn=DATA.nodes.filter(vis);document.getElementById('counts').innerHTML=`Showing ${vn.length} of ${DATA.nodes.length} entities (${vn.filter(isPerson).length} people). Edges: ${DATA.links.filter(l=>l.k!=='gap').length} sourced. Predictions: ${DATA.preds.length}${showPred?' (shown)':' (hidden)'}.`}
+const tog=(id,f)=>{const b=document.getElementById(id);b.onclick=()=>{f();b.classList.toggle('on');refresh()}};
+tog('bPred',()=>showPred=!showPred);tog('bArr',()=>showArr=!showArr);tog('bAll',()=>showAll=!showAll);tog('bLab',()=>showLab=!showLab);
+document.getElementById('gaps').innerHTML='<b>Gaps</b><br>'+DATA.nodes.filter(n=>n.t==='gap').map(n=>'&bull; '+n.name).join('<br>');
+refresh();
+const qs=new URLSearchParams(location.search);if(qs.get('pred')){showPred=true;document.getElementById('bPred').classList.add('on')}if(qs.get('arrows')){showArr=true;document.getElementById('bArr').classList.add('on')}
+Graph.cameraPosition({x:0,y:200,z:1300});
+window.__ready=false;setTimeout(()=>{refresh();Graph.zoomToFit(0,10);setTimeout(()=>{const c=Graph.camera().position;Graph.cameraPosition({x:c.x*0.68,y:c.y*0.68,z:c.z*0.68});setTimeout(()=>window.__ready=true,800)},300)},9000);
+</script></body></html>

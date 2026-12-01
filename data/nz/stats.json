@@ -1,0 +1,972 @@
+{
+ "stats": {
+  "cap_ai_shared": [
+   "Linda Robertson",
+   "Lindsay Wright",
+   "Paul Reid",
+   "Susan Peterson"
+  ],
+  "prim_ai_shared": [
+   "Linda Robertson"
+  ],
+  "aibodies_nzx_shared": [
+   "Caroline Rainsford"
+  ],
+  "smebodies_nzx_shared": [],
+  "smebodies_ai_shared": [
+   "Andrew Hunt"
+  ],
+  "n_nodes": 742,
+  "n_persons": 592,
+  "n_orgs": 144,
+  "n_edges": 791,
+  "n_gaps": 6,
+  "n_pred": 50,
+  "components": [
+   577,
+   26,
+   11,
+   11,
+   9,
+   9,
+   8,
+   8
+  ],
+  "largest_component": 577,
+  "junction_in_largest": false,
+  "types": {
+   "company": 103,
+   "government_body": 9,
+   "capital_pool": 21,
+   "network": 8,
+   "holding_structure": 3
+  },
+  "edge_types": {
+   "directs": 648,
+   "executive_of": 70,
+   "employed_by": 10,
+   "appointed_by": 2,
+   "owns_pct": 34,
+   "capital_flow": 1,
+   "partners_with": 2,
+   "invests_in": 3,
+   "member_of": 3,
+   "appoints_board": 18
+  },
+  "unmeasured_orgs": [
+   "AFT Pharmaceuticals Limited",
+   "AI Forum New Zealand",
+   "AMP KiwiSaver",
+   "ANZ KiwiSaver",
+   "ASB KiwiSaver",
+   "AWS New Zealand",
+   "Air New Zealand Limited",
+   "Airways Corporation of New Zealand Limited",
+   "Angel Association New Zealand",
+   "Animal Control Products Limited (Orillion)",
+   "Argosy Property Limited",
+   "AsureQuality Limited",
+   "Auckland Council",
+   "Auckland International Airport Limited",
+   "BDO Auckland",
+   "BNZ KiwiSaver",
+   "Bay of Plenty Regional Council",
+   "Blackbird Ventures (Aotearoa)",
+   "Booster",
+   "Briscoe Group Limited",
+   "Business Central",
+   "Business South",
+   "BusinessNZ",
+   "CDC Data Centres",
+   "Channel Infrastructure NZ Limited",
+   "Chorus Limited",
+   "Christchurch City Holdings",
+   "Christchurch International Airport Limited",
+   "Contact Energy Limited",
+   "Craigs Investment Partners",
+   "Crown Infrastructure Delivery Limited",
+   "Crown Irrigation Investments Limited",
+   "Delegat Group Limited",
+   "Dunedin International Airport Limited",
+   "EMA (Employers and Manufacturers Association)",
+   "Ebos Group Limited",
+   "Education Payroll Limited",
+   "Electricity Corporation of New Zealand Limited",
+   "Entrust",
+   "Ferry Holdings Limited",
+   "Fisher & Paykel Healthcare Corporation Limited",
+   "Fisher Funds",
+   "Fletcher Building Limited",
+   "Fonterra Co-operative Group Limited",
+   "Freightways Group Limited",
+   "Generate KiwiSaver",
+   "Genesis Energy Limited",
+   "Gentrack Group Limited",
+   "Goodman NZ Ltd & Goodman Property Services Ltd",
+   "Google New Zealand",
+   "Government Superannuation Fund Authority",
+   "Green Cross Health Limited",
+   "Hallenstein Glasson Holdings Limited",
+   "Hawke's Bay Airport Limited",
+   "Heartland Group Holdings Limited",
+   "Infratil Limited",
+   "Institute of Directors",
+   "Investore Property Limited",
+   "Jarden",
+   "Junction Central Limited (Junction AI)",
+   "K1W1",
+   "Kinetics Group",
+   "Kingfish Limited",
+   "Kiwi Group Capital Limited",
+   "Kiwi Property Group Limited",
+   "KiwiRail Holdings Limited",
+   "Kordia Group Limited",
+   "Landcorp Farming Limited",
+   "Lodestone Energy Limited",
+   "Longroad Energy",
+   "Mainfreight Limited",
+   "Mercury NZ Limited",
+   "Meridian Energy Limited",
+   "Meteorological Service of New Zealand Limited",
+   "Microsoft New Zealand",
+   "Milford Asset Management",
+   "Millennium & Copthorne Hotels New Zealand Limited",
+   "Morrison & Co",
+   "NZ Crown (shareholding Ministers)",
+   "NZX Limited",
+   "Napier Port Holdings Limited",
+   "National Infrastructure Funding and Financing Limited",
+   "National Provident Fund",
+   "Natural Hazards Commission Toka T\u016b Ake",
+   "New Zealand Green Investment Finance Limited",
+   "New Zealand Infrastructure Commission/Te Waihanga",
+   "New Zealand Lotteries Commission",
+   "New Zealand Post Limited",
+   "New Zealand Railways Corporation",
+   "New Zealand Trade and Enterprise",
+   "Oceania Healthcare Limited",
+   "One NZ",
+   "PIE Funds",
+   "Pacific Edge Limited",
+   "Port of Tauranga Limited",
+   "Precinct Properties NZ & Precinct Properties Investments Ltd",
+   "Property for Industry Limited",
+   "Public Trust",
+   "Punakaiki Fund / 2040 Ventures",
+   "Quotable Value Limited",
+   "RHCNZ Medical Imaging",
+   "Radio New Zealand Limited",
+   "Reserve Bank of New Zealand",
+   "Ryman Healthcare Limited",
+   "Sanford Limited",
+   "Santana Minerals Limited",
+   "Scales Corporation Limited",
+   "Simplicity",
+   "Skellerup Holdings Limited",
+   "Sky Network Television Limited",
+   "SkyCity Entertainment Group Limited",
+   "Southern Response Earthquake Services Limited",
+   "Spark New Zealand Limited",
+   "Stride Property Ltd & Stride Investment Management Ltd",
+   "Summerset Group Holdings Limited",
+   "Synlait Milk Limited",
+   "T&G Global Limited",
+   "Tech New Zealand",
+   "Television New Zealand Limited",
+   "The Colonial Motor Company Limited",
+   "The Network for Learning Limited",
+   "The Warehouse Group Limited",
+   "The a2 Milk Company Limited",
+   "Tourism Holdings Limited",
+   "Tower Limited",
+   "Transpower New Zealand Limited",
+   "Turners Automotive Group Limited",
+   "Vector Limited",
+   "Ventia Services Group Limited",
+   "Vista Group International Limited",
+   "Vital Healthcare Property Trust",
+   "Vulcan Steel Limited",
+   "Wellington Airport",
+   "Westpac (BT) KiwiSaver",
+   "Winton Land Limited",
+   "Xero"
+  ],
+  "mass_by_dir": {
+   "health": 0.0,
+   "transport": 0.0,
+   "energy_infra": 0.0,
+   "primary": 15300000000.0,
+   "ai_tech": 0.0,
+   "property": 0.0,
+   "industrial": 0.0,
+   "capital": 152735000000.0,
+   "consumer": 0.0,
+   "government": 0.0,
+   "network": 0.0
+  }
+ },
+ "paths": [
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": 5,
+   "path": "EMA (Employers and Manufacturers Association) > BusinessNZ > Katherine Rich > Ferry Holdings Limited > NZ Crown (shareholding Ministers) > Guardians of New Zealand Superannuation"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Accident Compensation Corporation",
+   "hops": 5,
+   "path": "EMA (Employers and Manufacturers Association) > BusinessNZ > Katherine Rich > Ferry Holdings Limited > NZ Crown (shareholding Ministers) > Accident Compensation Corporation"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Zespri",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Quayside Holdings",
+   "hops": 7,
+   "path": "EMA (Employers and Manufacturers Association) > BusinessNZ > Katherine Rich > Ferry Holdings Limited > NZ Crown (shareholding Ministers) > Meridian Energy Limited > Fraser Whineray > Quayside Holdings"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Icehouse Ventures",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": 6,
+   "path": "EMA (Employers and Manufacturers Association) > BusinessNZ > Katherine Rich > Ferry Holdings Limited > NZ Crown (shareholding Ministers) > Guardians of New Zealand Superannuation > NZ Growth Capital Partners (Elevate)"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": 4,
+   "path": "BusinessNZ > Katherine Rich > Ferry Holdings Limited > NZ Crown (shareholding Ministers) > Guardians of New Zealand Superannuation"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Accident Compensation Corporation",
+   "hops": 4,
+   "path": "BusinessNZ > Katherine Rich > Ferry Holdings Limited > NZ Crown (shareholding Ministers) > Accident Compensation Corporation"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Zespri",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Quayside Holdings",
+   "hops": 6,
+   "path": "BusinessNZ > Katherine Rich > Ferry Holdings Limited > NZ Crown (shareholding Ministers) > Meridian Energy Limited > Fraser Whineray > Quayside Holdings"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Icehouse Ventures",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": 5,
+   "path": "BusinessNZ > Katherine Rich > Ferry Holdings Limited > NZ Crown (shareholding Ministers) > Guardians of New Zealand Superannuation > NZ Growth Capital Partners (Elevate)"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": 4,
+   "path": "AI Forum New Zealand > Tom Lintern > New Zealand Post Limited > NZ Crown (shareholding Ministers) > Guardians of New Zealand Superannuation"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Accident Compensation Corporation",
+   "hops": 4,
+   "path": "AI Forum New Zealand > Riki Hollings > Spark New Zealand Limited > Lindsay Wright > Accident Compensation Corporation"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Zespri",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Quayside Holdings",
+   "hops": 5,
+   "path": "AI Forum New Zealand > Tom Lintern > New Zealand Post Limited > Brodie Stevens > Port of Tauranga Limited > Quayside Holdings"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Icehouse Ventures",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": 4,
+   "path": "AI Forum New Zealand > Tom Lintern > New Zealand Post Limited > Paul Reid > NZ Growth Capital Partners (Elevate)"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": 6,
+   "path": "Tech New Zealand > Graeme Muller > AI Forum New Zealand > Tom Lintern > New Zealand Post Limited > NZ Crown (shareholding Ministers) > Guardians of New Zealand Superannuation"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Accident Compensation Corporation",
+   "hops": 6,
+   "path": "Tech New Zealand > Graeme Muller > AI Forum New Zealand > Riki Hollings > Spark New Zealand Limited > Lindsay Wright > Accident Compensation Corporation"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Zespri",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Quayside Holdings",
+   "hops": 7,
+   "path": "Tech New Zealand > Caroline Rainsford > The Warehouse Group Limited > Dean Hamilton > Auckland International Airport Limited > Julia Hoare > Port of Tauranga Limited > Quayside Holdings"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Icehouse Ventures",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": 6,
+   "path": "Tech New Zealand > Bridget Snelling > Xero > Mark Cross > Chorus Limited > Paul Reid > NZ Growth Capital Partners (Elevate)"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Accident Compensation Corporation",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Zespri",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Quayside Holdings",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Icehouse Ventures",
+   "hops": 2,
+   "path": "Angel Association New Zealand > Jack McQuire > Icehouse Ventures"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": 4,
+   "path": "Institute of Directors > Karen Price > Public Trust > NZ Crown (shareholding Ministers) > Guardians of New Zealand Superannuation"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Accident Compensation Corporation",
+   "hops": 4,
+   "path": "Institute of Directors > Karen Price > Public Trust > NZ Crown (shareholding Ministers) > Accident Compensation Corporation"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Zespri",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Quayside Holdings",
+   "hops": 6,
+   "path": "Institute of Directors > Karen Price > Public Trust > NZ Crown (shareholding Ministers) > Meridian Energy Limited > Fraser Whineray > Quayside Holdings"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Icehouse Ventures",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": 5,
+   "path": "Institute of Directors > Karen Price > Public Trust > NZ Crown (shareholding Ministers) > Guardians of New Zealand Superannuation > NZ Growth Capital Partners (Elevate)"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Accident Compensation Corporation",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Zespri",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Quayside Holdings",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "path": "no public path"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Icehouse Ventures",
+   "hops": 0,
+   "path": "Icehouse Ventures"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": null,
+   "path": "no public path"
+  }
+ ],
+ "ppaths": [
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": 8,
+   "people": 4,
+   "path": "EMA (Employers and Manufacturers Association) > Michael Butler > Fletcher Building Limited > Sandra Dodds > Contact Energy Limited > Alison Barrass > Summerset Group Holdings Limited > Fiona Oliver > Guardians of New Zealand Superannuation"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Accident Compensation Corporation",
+   "hops": 12,
+   "people": 6,
+   "path": "EMA (Employers and Manufacturers Association) > Michael Butler > Fletcher Building Limited > Sandra Dodds > Contact Energy Limited > Alison Barrass > Precinct Properties NZ & Precinct Properties Investments Ltd > Anne Urlwin > Institute of Directors > Trish Oakley > New Zealand Lotteries Commission > Kim Gordon > Accident Compensation Corporation"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Zespri",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Quayside Holdings",
+   "hops": 10,
+   "people": 5,
+   "path": "EMA (Employers and Manufacturers Association) > Michael Butler > Fletcher Building Limited > Sandra Dodds > Contact Energy Limited > Alison Barrass > Summerset Group Holdings Limited > Mark Verbiest > Meridian Energy Limited > Fraser Whineray > Quayside Holdings"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "Icehouse Ventures",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "EMA (Employers and Manufacturers Association)",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": 10,
+   "people": 5,
+   "path": "EMA (Employers and Manufacturers Association) > Michael Butler > Fletcher Building Limited > James Miller > Vista Group International Limited > Susan Peterson > Xero > Mark Cross > Chorus Limited > Paul Reid > NZ Growth Capital Partners (Elevate)"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": 10,
+   "people": 5,
+   "path": "BusinessNZ > Andrew Hunt > EMA (Employers and Manufacturers Association) > Michael Butler > Fletcher Building Limited > Sandra Dodds > Contact Energy Limited > Alison Barrass > Summerset Group Holdings Limited > Fiona Oliver > Guardians of New Zealand Superannuation"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Accident Compensation Corporation",
+   "hops": 14,
+   "people": 7,
+   "path": "BusinessNZ > Andrew Hunt > EMA (Employers and Manufacturers Association) > Michael Butler > Fletcher Building Limited > Sandra Dodds > Contact Energy Limited > Alison Barrass > Precinct Properties NZ & Precinct Properties Investments Ltd > Anne Urlwin > Institute of Directors > Trish Oakley > New Zealand Lotteries Commission > Kim Gordon > Accident Compensation Corporation"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Zespri",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Quayside Holdings",
+   "hops": 12,
+   "people": 6,
+   "path": "BusinessNZ > Andrew Hunt > EMA (Employers and Manufacturers Association) > Michael Butler > Fletcher Building Limited > James Miller > Channel Infrastructure NZ Limited > Angela Bull > Property for Industry Limited > Dean Bracewell > Port of Tauranga Limited > Fraser Whineray > Quayside Holdings"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "Icehouse Ventures",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "BusinessNZ",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": 12,
+   "people": 6,
+   "path": "BusinessNZ > Andrew Hunt > EMA (Employers and Manufacturers Association) > Michael Butler > Fletcher Building Limited > James Miller > Vista Group International Limited > Susan Peterson > Xero > Mark Cross > Chorus Limited > Paul Reid > NZ Growth Capital Partners (Elevate)"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": 10,
+   "people": 5,
+   "path": "AI Forum New Zealand > Tom Lintern > New Zealand Post Limited > Alastair Bell > Vector Limited > Anne Urlwin > Precinct Properties NZ & Precinct Properties Investments Ltd > Alison Barrass > Summerset Group Holdings Limited > Fiona Oliver > Guardians of New Zealand Superannuation"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Accident Compensation Corporation",
+   "hops": 4,
+   "people": 2,
+   "path": "AI Forum New Zealand > Riki Hollings > Spark New Zealand Limited > Lindsay Wright > Accident Compensation Corporation"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Zespri",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Quayside Holdings",
+   "hops": 6,
+   "people": 3,
+   "path": "AI Forum New Zealand > Tom Lintern > New Zealand Post Limited > Brodie Stevens > Port of Tauranga Limited > Fraser Whineray > Quayside Holdings"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "Icehouse Ventures",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "AI Forum New Zealand",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": 4,
+   "people": 2,
+   "path": "AI Forum New Zealand > Tom Lintern > New Zealand Post Limited > Paul Reid > NZ Growth Capital Partners (Elevate)"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": 8,
+   "people": 4,
+   "path": "Tech New Zealand > Caroline Rainsford > The Warehouse Group Limited > Dean Hamilton > Auckland International Airport Limited > Grant Devonport > Freightways Group Limited > Fiona Oliver > Guardians of New Zealand Superannuation"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Accident Compensation Corporation",
+   "hops": 6,
+   "people": 3,
+   "path": "Tech New Zealand > Graeme Muller > AI Forum New Zealand > Riki Hollings > Spark New Zealand Limited > Lindsay Wright > Accident Compensation Corporation"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Zespri",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Quayside Holdings",
+   "hops": 8,
+   "people": 4,
+   "path": "Tech New Zealand > Caroline Rainsford > The Warehouse Group Limited > Dean Hamilton > Auckland International Airport Limited > Julia Hoare > Meridian Energy Limited > Fraser Whineray > Quayside Holdings"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "Icehouse Ventures",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Tech New Zealand",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": 6,
+   "people": 3,
+   "path": "Tech New Zealand > Graeme Muller > AI Forum New Zealand > Tom Lintern > New Zealand Post Limited > Paul Reid > NZ Growth Capital Partners (Elevate)"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Accident Compensation Corporation",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Zespri",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Quayside Holdings",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "Icehouse Ventures",
+   "hops": 2,
+   "people": 1,
+   "path": "Angel Association New Zealand > Jack McQuire > Icehouse Ventures"
+  },
+  {
+   "onramp": "Angel Association New Zealand",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": 6,
+   "people": 3,
+   "path": "Institute of Directors > Anne Urlwin > Precinct Properties NZ & Precinct Properties Investments Ltd > Alison Barrass > Summerset Group Holdings Limited > Fiona Oliver > Guardians of New Zealand Superannuation"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Accident Compensation Corporation",
+   "hops": 4,
+   "people": 2,
+   "path": "Institute of Directors > Trish Oakley > New Zealand Lotteries Commission > Kim Gordon > Accident Compensation Corporation"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Zespri",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Quayside Holdings",
+   "hops": 8,
+   "people": 4,
+   "path": "Institute of Directors > Anne Urlwin > Precinct Properties NZ & Precinct Properties Investments Ltd > Alison Barrass > Summerset Group Holdings Limited > Mark Verbiest > Meridian Energy Limited > Fraser Whineray > Quayside Holdings"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "Icehouse Ventures",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Institute of Directors",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": 6,
+   "people": 3,
+   "path": "Institute of Directors > Anne Urlwin > Vector Limited > Paula Rebstock > New Zealand Post Limited > Paul Reid > NZ Growth Capital Partners (Elevate)"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Guardians of New Zealand Superannuation",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Accident Compensation Corporation",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Foodstuffs North Island",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Zespri",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Quayside Holdings",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Auckland Future Fund",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "Icehouse Ventures",
+   "hops": 0,
+   "people": 0,
+   "path": "Icehouse Ventures"
+  },
+  {
+   "onramp": "Icehouse Ventures",
+   "target": "NZ Growth Capital Partners (Elevate)",
+   "hops": null,
+   "people": null,
+   "path": "no public people path"
+  }
+ ],
+ "gaps": [
+  {
+   "id": "gap-sme",
+   "name": "Owner-run SME mass with almost no connectors",
+   "reason": "546,732 NZ firms with fewer than 20 staff (97% of firms have fewer than 20 employees; 28% of employees (about 650,000 people); 26% to over a quarter of GDP; Feb 2019 business demography (MBIE, published 2020)). In this map that mass is only reachable through the business-association boards. People on those boards who also sit on an NZX board: 0 (none). Named SME owners or advisors on them: Andrew Hunt (owner-MD, Kinetics Group) and Jugdis Parbhu (BDO, NZ-owned SME clients)."
+  },
+  {
+   "id": "gap-capital-ai",
+   "name": "Capital mass with thin AI-direction ties",
+   "reason": "Measured capital-pool and finance mass in the map is about NZ$153b. Only 4 people sit on both a capital node and an AI/tech node (Linda Robertson, Lindsay Wright, Paul Reid, Susan Peterson). Venture pools (Icehouse, Elevate, Blackbird) are under NZ$1b each against NZ$94.35b (Super Fund) and NZ$53.5b (ACC)."
+  },
+  {
+   "id": "gap-primary-ai",
+   "name": "Primary-industry mass with no AI-direction board ties",
+   "reason": "Measured primary-industry mass (NZX caps + Zespri and Foodstuffs NI revenue) is about NZ$15b. Shared directors between primary and AI/tech nodes: 1 (Linda Robertson)."
+  },
+  {
+   "id": "gap-aibodies",
+   "name": "AI bodies are disconnected from listed-company boards",
+   "reason": "People on the AI Forum executive council or the Tech NZ board who also hold an NZX board seat: 1 (Caroline Rainsford). AI council members are mostly staff of vendors (Spark, Microsoft, Google, AWS) and agencies, not directors of the mass."
+  },
+  {
+   "id": "gap-kiwisaver",
+   "name": "KiwiSaver boards not mapped (data gap, UNMEASURED)",
+   "reason": "The top 10 KiwiSaver providers (most of the KiwiSaver market by assets; figures not redistributed here) sit in the map with no directors mapped. Their boards were not fetched in v1, so their bridging role is UNMEASURED."
+  },
+  {
+   "id": "gap-junction",
+   "name": "Junction: no public path to the mass",
+   "reason": "The only public tie found is Tom Hall-Taylor as founder and director of Junction Central Limited (getjunction.ai/about). There is no public board, investor or association tie from Junction to any node here. Shortest public paths are therefore UNDEFINED; the nearest on-ramps are joinable bodies (EMA, BusinessNZ regions, AI Forum, Tech NZ, Angel Association)."
+  }
+ ]
+}

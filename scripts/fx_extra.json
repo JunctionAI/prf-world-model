@@ -1,0 +1,8 @@
+{
+  "AED": {
+    "usd_per_unit": 0.2722772277227723,
+    "date": "2025-12-31",
+    "source": "data/seed/global/verified-mass.csv (wd-Q55645212, notes)",
+    "derivation": "Mubadala FY2025 Annual Review AUM in billions: USD 385 / AED 1414. Approximate reporting-date rate from rounded amounts."
+  }
+}

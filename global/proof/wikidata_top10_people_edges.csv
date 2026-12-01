@@ -1,0 +1,129 @@
+company,relation,target,target_qid
+Alphabet Inc.,board_member,Alan Mulally,Q348874
+Alphabet Inc.,board_member,Ann Mather,Q3617636
+Alphabet Inc.,board_member,Frances Arnold,Q4273363
+Alphabet Inc.,board_member,John Doerr,Q1380459
+Alphabet Inc.,board_member,John L. Hennessy,Q92854
+Alphabet Inc.,board_member,Larry Page,Q4934
+Alphabet Inc.,board_member,Q81810283,Q81810283
+Alphabet Inc.,board_member,R. Martin Chavez,Q29514930
+Alphabet Inc.,board_member,Ram Shriram,Q12988436
+Alphabet Inc.,board_member,"Roger W. Ferguson, Jr.",Q7359066
+Alphabet Inc.,board_member,Sergey Brin,Q92764
+Alphabet Inc.,board_member,Sundar Pichai,Q3503829
+Alphabet Inc.,ceo,Sundar Pichai,Q3503829
+Alphabet Inc.,owned_by,Eric Schmidt,Q92747
+Alphabet Inc.,owned_by,Larry Page,Q4934
+Alphabet Inc.,owned_by,Sergey Brin,Q92764
+Alphabet Inc.,owned_by,The Vanguard Group,Q849363
+Amazon,board_member,Andy Jassy,Q41812531
+Amazon,board_member,Brad Smith,Q4953873
+Amazon,board_member,Daniel P. Huttenlocher,Q1162007
+Amazon,board_member,Edith Cooper,Q109497888
+Amazon,board_member,Indra Nooyi,Q264913
+Amazon,board_member,Jamie S. Gorelick,Q376800
+Amazon,board_member,Jeff Bezos,Q312556
+Amazon,board_member,Jon Rubinstein,Q869322
+Amazon,board_member,Judy McGrath,Q1571715
+Amazon,board_member,Keith B. Alexander,Q1360488
+Amazon,board_member,Patty Stonesifer,Q7148734
+Amazon,board_member,Thomas O. Ryder,Q20685374
+Amazon,board_member,Wendell Weeks,Q36697638
+Amazon,ceo,Andy Jassy,Q41812531
+Amazon,ceo,Jeff Bezos,Q312556
+Amazon,chair,Andy Jassy,Q41812531
+Amazon,owned_by,BlackRock,Q219635
+Amazon,owned_by,Jeff Bezos,Q312556
+Amazon,owned_by,The Vanguard Group,Q849363
+Apple Inc.,board_member,Al Gore,Q19673
+Apple Inc.,board_member,Andrea Jung,Q271117
+Apple Inc.,board_member,Arthur D. Levinson,Q709063
+Apple Inc.,board_member,James A. Bell,Q6128032
+Apple Inc.,board_member,Ronald Sugar,Q7365310
+Apple Inc.,board_member,Susan Wagner,Q17388808
+Apple Inc.,ceo,Q106028933,Q106028933
+Apple Inc.,chair,Arthur D. Levinson,Q709063
+Apple Inc.,owned_by,Berkshire Hathaway,Q217583
+Apple Inc.,owned_by,BlackRock,Q219635
+Apple Inc.,owned_by,State Street Investment Management,Q7603552
+Apple Inc.,owned_by,The Vanguard Group,Q849363
+JPMorgan Chase,board_member,Alex Gorsky,Q16193601
+JPMorgan Chase,board_member,Alicia Boler Davis,Q56528601
+JPMorgan Chase,board_member,Ginni Rometty,Q49971
+JPMorgan Chase,board_member,James Crown,Q16185302
+JPMorgan Chase,board_member,Jamie Dimon,Q922169
+JPMorgan Chase,board_member,Linda Bammann,Q109596276
+JPMorgan Chase,board_member,Mark Weinberger,Q14538344
+JPMorgan Chase,board_member,Mellody Hobson,Q6813152
+JPMorgan Chase,board_member,Mike Neal,Q109596529
+JPMorgan Chase,board_member,Phebe Novakovic,Q4970379
+JPMorgan Chase,board_member,Steve Burke,Q3498872
+JPMorgan Chase,board_member,Timothy P. Flynn,Q93592590
+JPMorgan Chase,board_member,Todd Combs,Q7812320
+JPMorgan Chase,ceo,Jamie Dimon,Q922169
+JPMorgan Chase,owned_by,BlackRock,Q219635
+JPMorgan Chase,owned_by,The Vanguard Group,Q849363
+Meta Platforms,board_member,Drew Houston,Q5307199
+Meta Platforms,board_member,John D. Arnold,Q6228096
+Meta Platforms,board_member,Marc Andreessen,Q62882
+Meta Platforms,board_member,Mark Zuckerberg,Q36215
+Meta Platforms,board_member,Nancy Killefer,Q6962779
+Meta Platforms,board_member,Peggy Alford,Q109363035
+Meta Platforms,board_member,Peter Thiel,Q705525
+Meta Platforms,board_member,Robert M. Kimmitt,Q822657
+Meta Platforms,board_member,Sheryl Sandberg,Q234653
+Meta Platforms,board_member,Tan Hock Eng,Q47672827
+Meta Platforms,board_member,Tony Xu,Q105038817
+Meta Platforms,board_member,Tracey Travis,Q109727298
+Meta Platforms,ceo,Mark Zuckerberg,Q36215
+Meta Platforms,chair,Mark Zuckerberg,Q36215
+Meta Platforms,owned_by,BlackRock,Q219635
+Meta Platforms,owned_by,Dustin Moskovitz,Q370217
+Meta Platforms,owned_by,Eduardo Saverin,Q312663
+Meta Platforms,owned_by,Mark Zuckerberg,Q36215
+Microsoft,board_member,Catherine MacGregor,Q107352040
+Microsoft,board_member,Charlie Scharf,Q18386868
+Microsoft,board_member,Emma Walmsley,Q27058352
+Microsoft,board_member,Hugh Francis Johnston,Q80049510
+Microsoft,board_member,John W. Stanton,Q6262563
+Microsoft,board_member,Mark Mason,Q107750634
+Microsoft,board_member,Penny Pritzker,Q293365
+Microsoft,board_member,Reid Hoffman,Q211098
+Microsoft,board_member,Sandi Peterson,Q20984972
+Microsoft,board_member,Satya Nadella,Q7426870
+Microsoft,board_member,Teri List,Q80050392
+Microsoft,ceo,Satya Nadella,Q7426870
+Microsoft,owned_by,BlackRock,Q219635
+Microsoft,owned_by,The Vanguard Group,Q849363
+Nvidia,board_member,A. Brooke Seawell,Q124911295
+Nvidia,board_member,Aarti Shah,Q113509387
+Nvidia,board_member,Dawn Hudson,Q124879578
+Nvidia,board_member,Harvey C. Jones,Q116376004
+Nvidia,board_member,John O. Dabiri,Q6228369
+Nvidia,board_member,Mark Stevens,Q6769848
+Nvidia,board_member,Melissa Lora,Q124907215
+Nvidia,board_member,Stephen Neal,Q7610086
+Nvidia,board_member,Tench Coxe,Q124879467
+Nvidia,ceo,Q305177,Q305177
+Nvidia,owned_by,BlackRock,Q219635
+Nvidia,owned_by,Q305177,Q305177
+Nvidia,owned_by,The Vanguard Group,Q849363
+TSMC,ceo,C. C. Wei,Q115649193
+TSMC,chair,C. C. Wei,Q115649193
+Tesla,board_member,Elon Musk,Q317521
+Tesla,board_member,Hiromichi Mizuno,Q86744346
+Tesla,board_member,Ira Ehrenpreis,Q104626485
+Tesla,board_member,J. B. Straubel,Q6107808
+Tesla,board_member,James Murdoch,Q471851
+Tesla,board_member,Joe Gebbia,Q19560551
+Tesla,board_member,Kathleen Wilson-Thompson,Q60330177
+Tesla,board_member,Kimbal Musk,Q6409751
+Tesla,board_member,Larry Ellison,Q92759
+Tesla,board_member,Robyn Denholm,Q58345040
+Tesla,ceo,Elon Musk,Q317521
+Tesla,chair,Robyn Denholm,Q58345040
+Tesla,owned_by,Baillie Gifford,Q4848455
+Tesla,owned_by,Capital Group Companies,Q505275
+Tesla,owned_by,Capital Ventures International,Q104626435
+Tesla,owned_by,Elon Musk,Q317521
+Tesla,owned_by,Larry Ellison,Q92759

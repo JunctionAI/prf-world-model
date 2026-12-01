@@ -1,0 +1,31 @@
+entity_id,name,check,result,source_url,notes
+wd-Q679322,Saudi Aramco,wikidata_market_cap,stale_or_wrong,https://companiesmarketcap.com/,Wikidata value dated 2020-01-01 (older than 2024) and roughly 14x the current USD market cap on the quote page; looks like a unit/currency error.
+wd-Q312,Apple Inc.,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about +1%).
+wd-Q2283,Microsoft,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about +10%).
+wd-Q182477,Nvidia,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about -4%).
+wd-Q20800404,Alphabet Inc.,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about -6%).
+wd-Q3884,Amazon,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about +2%).
+wd-Q713418,TSMC,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about +5%).
+wd-Q555925,Broadcom,wikidata_market_cap,exclude,https://www.wikidata.org/wiki/Q555925,Duplicate: Wikidata describes this item as 'A subsidiary of Broadcom Inc.' (the former Broadcom Corporation) and it carries the same AVGO ticker as wd-Q790060. Keep wd-Q790060 as the listed company.
+wd-Q193701,SpaceX,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about -7%).
+wd-Q739084,U.S. Bancorp,wikidata_market_cap,stale_or_wrong,https://companiesmarketcap.com/us-bancorp/marketcap/,Wikidata value dated 2021-07-17 (older than 2024) and more than 10x the current market cap on the quote page; clearly wrong.
+wd-Q478214,Tesla,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about -8%). Separate issue: verify-list country says Israel; Tesla is a United States company.
+wd-Q790060,Broadcom,wikidata_market_cap,ok,https://companiesmarketcap.com/,"Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about -11%). This is Broadcom Inc., the listed parent; wd-Q555925 is its duplicate."
+wd-Q380,Meta Platforms,wikidata_market_cap,ok,https://companiesmarketcap.com/,"Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about -13%). Wikidata value is dated 2025-05-01, so ageing."
+wd-Q116758847,Anthropic,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about -20%).
+wd-Q192314,JPMorgan Chase,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (under 1%).
+wd-Q13479982,cryptocurrency,wikidata_market_cap,exclude,https://www.wikidata.org/wiki/Q13479982,Not a company: Wikidata item is the concept 'digital currency not reliant on a central authority'. Value is an aggregate crypto market figure dated 2022.
+wd-Q328840,Visa Inc.,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (under 1%).
+wd-Q483551,Q483551 (Walmart),wikidata_market_cap,exclude,https://www.wikidata.org/wiki/Q483551,"Item has no English label, so it shows as a bare QID. Wikidata description and WMT ticker identify it as Walmart. Excluded per brief; if re-added under the name Walmart, note the 2025-05-01 value is about 23% below the current quote-page market cap."
+wd-Q632240,Eli Lilly and Company,wikidata_market_cap,stale_or_wrong,https://companiesmarketcap.com/,Wikidata value dated 2025-05-01 is about 42% below the current market cap on the quote page.
+wd-Q128896,AMD,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about -8%).
+wd-Q156238,ExxonMobil,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about +5%).
+wd-Q1359568,Alibaba Group,wikidata_market_cap,stale_or_wrong,https://companiesmarketcap.com/,Wikidata value dated 2022-02-01 (older than 2024) and roughly 3x the current market cap on the quote page.
+wd-Q489921,Mastercard,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (under 1%).
+wd-Q116452644,"Netflix, Inc.",wikidata_market_cap,stale_or_wrong,https://companiesmarketcap.com/,Wikidata value dated 2025-06-30 is more than 2x the current market cap on the quote page.
+wd-Q333718,Johnson & Johnson,wikidata_market_cap,stale_or_wrong,https://companiesmarketcap.com/,Wikidata value dated 2021-06-23 (older than 2024) and about 33% below the current market cap on the quote page.
+wd-Q319642,Chevron Corporation,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about +3%).
+wd-Q3295867,The Coca-Cola Company,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about +3%).
+wd-Q212405,Procter & Gamble,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about -2%).
+wd-Q19900,Oracle Corporation,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about +15%).
+wd-Q173395,Cisco,wikidata_market_cap,ok,https://companiesmarketcap.com/,Wikidata value within ~30% of current market cap on quote page opened 2026-12-02 (about -6%).

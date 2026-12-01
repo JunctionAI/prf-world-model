@@ -1,0 +1,2948 @@
+{
+  "head" : {
+    "vars" : [ "co", "coLabel", "p", "pLabel", "rel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106028933"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "ceo"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "pLabel" : {
+        "type" : "literal",
+        "value" : "Q106028933"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36215"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "ceo"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mark Zuckerberg"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7426870"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "ceo"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Satya Nadella"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312556"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "ceo"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jeff Bezos"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41812531"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "ceo"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Andy Jassy"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q305177"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "ceo"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "type" : "literal",
+        "value" : "Q305177"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q922169"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "ceo"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jamie Dimon"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q317521"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "ceo"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Elon Musk"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q713418"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q115649193"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "ceo"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "TSMC"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "C. C. Wei"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3503829"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "ceo"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sundar Pichai"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q217583"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Berkshire Hathaway"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219635"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "BlackRock"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q849363"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Vanguard Group"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7603552"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "State Street Investment Management"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36215"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mark Zuckerberg"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219635"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "BlackRock"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312663"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Eduardo Saverin"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q370217"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dustin Moskovitz"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219635"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "BlackRock"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q849363"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Vanguard Group"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219635"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "BlackRock"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312556"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jeff Bezos"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q849363"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Vanguard Group"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219635"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "BlackRock"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q305177"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "type" : "literal",
+        "value" : "Q305177"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q849363"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Vanguard Group"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219635"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "BlackRock"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q849363"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Vanguard Group"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q92759"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Larry Ellison"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q317521"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Elon Musk"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q505275"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Capital Group Companies"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4848455"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Baillie Gifford"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q104626435"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Capital Ventures International"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4934"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Larry Page"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q92747"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Eric Schmidt"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q92764"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sergey Brin"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q849363"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "owned_by"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Vanguard Group"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q709063"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "chair"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Arthur D. Levinson"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36215"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "chair"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mark Zuckerberg"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41812531"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "chair"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Andy Jassy"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q58345040"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "chair"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Robyn Denholm"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q713418"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q115649193"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "chair"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "TSMC"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "C. C. Wei"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19673"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Al Gore"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q271117"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Andrea Jung"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q709063"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Arthur D. Levinson"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6128032"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "James A. Bell"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7365310"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ronald Sugar"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17388808"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Apple Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Susan Wagner"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36215"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mark Zuckerberg"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q62882"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Marc Andreessen"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q234653"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sheryl Sandberg"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q705525"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Peter Thiel"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q822657"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Robert M. Kimmitt"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5307199"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Drew Houston"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6228096"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "John D. Arnold"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6962779"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nancy Killefer"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47672827"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tan Hock Eng"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q105038817"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tony Xu"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109363035"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Peggy Alford"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109727298"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Meta Platforms"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tracey Travis"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q211098"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Reid Hoffman"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q293365"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Penny Pritzker"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6262563"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "John W. Stanton"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7426870"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Satya Nadella"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18386868"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Charlie Scharf"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20984972"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sandi Peterson"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27058352"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Emma Walmsley"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q80049510"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hugh Francis Johnston"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q80050392"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Teri List"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107352040"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Catherine MacGregor"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2283"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107750634"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Microsoft"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mark Mason"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q264913"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Indra Nooyi"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q312556"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jeff Bezos"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q376800"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jamie S. Gorelick"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q869322"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jon Rubinstein"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1162007"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Daniel P. Huttenlocher"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1360488"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Keith B. Alexander"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1571715"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Judy McGrath"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4953873"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brad Smith"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7148734"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Patty Stonesifer"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20685374"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Thomas O. Ryder"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36697638"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wendell Weeks"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41812531"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Andy Jassy"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3884"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109497888"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amazon"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Edith Cooper"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6228369"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "John O. Dabiri"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6769848"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mark Stevens"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7610086"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stephen Neal"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113509387"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Aarti Shah"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q116376004"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Harvey C. Jones"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124879467"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tench Coxe"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124879578"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dawn Hudson"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124907215"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Melissa Lora"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182477"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124911295"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nvidia"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "A. Brooke Seawell"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q49971"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ginni Rometty"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q922169"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jamie Dimon"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3498872"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Steve Burke"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4970379"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Phebe Novakovic"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6813152"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mellody Hobson"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7812320"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Todd Combs"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14538344"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mark Weinberger"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16185302"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "James Crown"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16193601"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alex Gorsky"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56528601"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alicia Boler Davis"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q93592590"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Timothy P. Flynn"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109596276"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Linda Bammann"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192314"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109596529"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JPMorgan Chase"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mike Neal"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q92759"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Larry Ellison"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q317521"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Elon Musk"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q471851"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "James Murdoch"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6107808"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "J. B. Straubel"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6409751"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kimbal Musk"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19560551"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Joe Gebbia"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q58345040"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Robyn Denholm"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q60330177"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kathleen Wilson-Thompson"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q86744346"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hiromichi Mizuno"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q478214"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q104626485"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tesla"
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ira Ehrenpreis"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4934"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Larry Page"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q92764"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sergey Brin"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q92854"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "John L. Hennessy"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q348874"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alan Mulally"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1380459"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "John Doerr"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3503829"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sundar Pichai"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3617636"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ann Mather"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4273363"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Frances Arnold"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7359066"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Roger W. Ferguson, Jr."
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12988436"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ram Shriram"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29514930"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "R. Martin Chavez"
+      }
+    }, {
+      "co" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20800404"
+      },
+      "p" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81810283"
+      },
+      "rel" : {
+        "type" : "literal",
+        "value" : "board_member"
+      },
+      "coLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Alphabet Inc."
+      },
+      "pLabel" : {
+        "type" : "literal",
+        "value" : "Q81810283"
+      }
+    } ]
+  }
+}
